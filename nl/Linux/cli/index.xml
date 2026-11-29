@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>CLI on Benjamin Italiaander</title><link>https://tlnd.org/nl/Linux/cli/</link><description>Recent content in CLI on Benjamin Italiaander</description><generator>Hugo</generator><language>nl</language><lastBuildDate>Tue, 18 Nov 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://tlnd.org/nl/Linux/cli/index.xml" rel="self" type="application/rss+xml"/><item><title>Dag screen, hallo Zellij</title><link>https://tlnd.org/nl/Linux/cli/bye-bye-screen-hello-zellij/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/bye-bye-screen-hello-zellij/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/bye-bye-screen-hello-zellij/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;⚠️ &lt;strong&gt;Deze notitie is oud.&lt;/strong&gt; Op mijn desktop gebruik ik Zellij niet meer: ik gebruik nu de
+&lt;a href="https://tlnd.org/nl/Linux/cli/kitty_terminal/"&gt;kitty-terminal&lt;/a&gt;, waarvan de tabbladen, splitsingen en lay-outs alles
+doen waar ik Zellij voor gebruikte. Op een server is Zellij (of tmux) nog steeds een goede
+keuze, als je sessies wilt die blijven draaien als je de terminal sluit of je SSH-verbinding
+wegvalt.&lt;/p&gt;</description></item><item><title>Diff: twee bestanden vergelijken</title><link>https://tlnd.org/nl/Linux/cli/diff/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/diff/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/diff/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="de-verschillen-tussen-twee-bestanden-tonen"&gt;De verschillen tussen twee bestanden tonen&lt;/h1&gt;
+&lt;p&gt;Naast elkaar, in twee kolommen:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;diff --side-by-side file_one.txt file_two.txt
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Naast elkaar, met alleen de regels die verschillen:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;diff --side-by-side --suppress-common-lines file_one.txt file_two.txt
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;code&gt;-y&lt;/code&gt; is de korte vorm van &lt;code&gt;--side-by-side&lt;/code&gt;.&lt;/p&gt;</description></item><item><title>Een kolom uit een bestand halen</title><link>https://tlnd.org/nl/Linux/cli/Filter_from_tab/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/Filter_from_tab/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/Filter_from_tab/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="een-bepaalde-kolom-ophalen-in-de-linux-cli"&gt;Een bepaalde kolom ophalen in de Linux-CLI&lt;/h1&gt;
+&lt;p&gt;Soms wil je op de Linux-commandoregel een bepaalde kolom (of een veld gescheiden door tabs) uit een bestand halen.&lt;/p&gt;
+&lt;h3 id="voorbeeldbestand"&gt;Voorbeeldbestand&lt;/h3&gt;
+&lt;p&gt;Stel dat we een bestand (&lt;code&gt;file.txt&lt;/code&gt;) hebben met deze inhoud:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;A B C 
+D E F 
+G H I 
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id="de-eerste-kolom-ophalen"&gt;De eerste kolom ophalen&lt;/h3&gt;
+&lt;p&gt;Om de eerste kolom van elke regel te krijgen, gebruik je &lt;code&gt;awk&lt;/code&gt;:&lt;/p&gt;</description></item><item><title>Een QR-code maken vanuit een pipe in de Linux-CLI</title><link>https://tlnd.org/nl/Linux/cli/qrcode/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/qrcode/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/qrcode/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="een-qr-code-maken-van-de-uitvoer-van-een-commando"&gt;Een QR-code maken van de uitvoer van een commando&lt;/h1&gt;
+&lt;p&gt;Ik wilde de uitvoer van een commando omzetten in een QR-code. Zo maak je een QR-code vanuit een pipe in de Linux-CLI:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;qrencode -t ansiutf8 &amp;lt; ./somefile.txt
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Ik beheer mijn wachtwoorden met &lt;code&gt;pass&lt;/code&gt; en wilde een wachtwoord met een QR-code naar mijn telefoon overzetten:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pass work/someaccount &lt;span class="p"&gt;|&lt;/span&gt; head -n1 &lt;span class="p"&gt;|&lt;/span&gt; tr -d &lt;span class="s1"&gt;&amp;#39;\n&amp;#39;&lt;/span&gt; &lt;span class="p"&gt;|&lt;/span&gt; qrencode -t ansiutf8
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;code&gt;tr&lt;/code&gt; haalt het regeleinde aan het eind weg.&lt;/p&gt;</description></item><item><title>Elk woord op een eigen regel</title><link>https://tlnd.org/nl/Linux/cli/remove-blank-spaces/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/remove-blank-spaces/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/remove-blank-spaces/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="elk-woord-op-een-eigen-regel-zetten"&gt;Elk woord op een eigen regel zetten&lt;/h1&gt;
+&lt;p&gt;Heb je een bestand met tekst zoals dit:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-text" data-lang="text"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;abcd efdg ijklm sfgsdf
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sdgf gfgf gdfg dgdffdg
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;en wil je elk woord op een aparte regel, dan is &lt;code&gt;xargs&lt;/code&gt; het makkelijkst:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;xargs -n &lt;span class="m"&gt;1&lt;/span&gt; &amp;lt; ./somefile.txt
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>ImageMagick</title><link>https://tlnd.org/nl/Linux/cli/ImageMagick/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/ImageMagick/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/ImageMagick/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="imagemagick-gebruiken"&gt;ImageMagick gebruiken&lt;/h1&gt;
+&lt;p&gt;Moet je snel een afbeelding of document omzetten? ImageMagick is een commandoregeltool die je daarbij heel veel tijd kan besparen. Hier een korte handleiding om het te installeren en te gebruiken om afbeeldingen, pdf&amp;rsquo;s en meer om te zetten. Ideaal om herhalend werk te automatiseren.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;💡 In ImageMagick 7 heet het commando &lt;code&gt;convert&lt;/code&gt; voortaan &lt;code&gt;magick&lt;/code&gt; (bijvoorbeeld &lt;code&gt;magick input.psd output.jpg&lt;/code&gt;). &lt;code&gt;convert&lt;/code&gt; werkt nog wel, maar is verouderd.&lt;/p&gt;</description></item><item><title>Kopiëren en plakken in de CLI</title><link>https://tlnd.org/nl/Linux/cli/copy-and-paste-in-cli/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/copy-and-paste-in-cli/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/copy-and-paste-in-cli/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="kopiëren-en-plakken-in-de-linux-terminal-is-makkelijk-met-xclip"&gt;Kopiëren en plakken in de Linux-terminal is makkelijk met xclip&lt;/h1&gt;
+&lt;h3 id="een-eenvoudig-commando"&gt;Een eenvoudig commando&lt;/h3&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# Copy whatever is piped in to the clipboard&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;xclip -selection c
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="er-een-functie-van-maken"&gt;Er een functie van maken&lt;/h3&gt;
+&lt;p&gt;Ik vergeet het commando steeds, dus heb ik een functie aan mijn &lt;code&gt;.bashrc&lt;/code&gt; toegevoegd:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# Use it by piping something into copy-to-clipboard&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;copy-to-clipboard&lt;span class="o"&gt;()&lt;/span&gt; &lt;span class="o"&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; xclip -selection c
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="o"&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# For example:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;cat some-file.txt &lt;span class="p"&gt;|&lt;/span&gt; copy-to-clipboard
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="onder-wayland"&gt;Onder Wayland&lt;/h3&gt;
+&lt;p&gt;&lt;code&gt;xclip&lt;/code&gt; werkt alleen met X11. De meeste desktops (GNOME op Fedora en Ubuntu) gebruiken nu &lt;strong&gt;Wayland&lt;/strong&gt;, en daar heb je &lt;code&gt;wl-copy&lt;/code&gt; uit het pakket &lt;code&gt;wl-clipboard&lt;/code&gt; nodig:&lt;/p&gt;</description></item><item><title>Markdown lezen in de CLI</title><link>https://tlnd.org/nl/Linux/cli/read_markdown_in_cli/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/read_markdown_in_cli/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/read_markdown_in_cli/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="markdown-bestanden-lezen-op-de-linux-commandoregel"&gt;Markdown-bestanden lezen op de Linux-commandoregel&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/charmbracelet/glow" class="external-link" target="_blank" rel="noopener"&gt;Glow&lt;/a&gt;: een handige tool die ik tegenkwam. Goed onderhouden en makkelijk in gebruik.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/Textualize/frogmouth" class="external-link" target="_blank" rel="noopener"&gt;Frogmouth&lt;/a&gt;: een eenvoudige Markdown-viewer voor de CLI, gebouwd met &lt;a href="https://github.com/Textualize/textual" class="external-link" target="_blank" rel="noopener"&gt;Textual&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ttscoff/mdless" class="external-link" target="_blank" rel="noopener"&gt;mdless&lt;/a&gt;: lijkt niet regelmatig onderhouden te worden, maar geeft Markdown-bestanden goed weer in de CLI.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/markdownlint/markdownlint" class="external-link" target="_blank" rel="noopener"&gt;Markdown lint tool&lt;/a&gt;: voor de Markdown-puristen, een tool om je Markdown-bestanden te controleren. Niet goed onderhouden.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Uitgaande verbindingen tonen</title><link>https://tlnd.org/nl/Linux/cli/outgoing_connections/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/outgoing_connections/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/outgoing_connections/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="uitgaande-verbindingen-tonen-in-de-linux-cli"&gt;Uitgaande verbindingen tonen in de Linux-CLI&lt;/h1&gt;
+&lt;p&gt;Een klein voorbeeld om de externe adressen van je verbindingen te tonen.&lt;/p&gt;
+&lt;p&gt;Uitgaande TCP-verbindingen:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;netstat -atn &lt;span class="p"&gt;|&lt;/span&gt; tr -s &lt;span class="s1"&gt;&amp;#39; &amp;#39;&lt;/span&gt; &lt;span class="p"&gt;|&lt;/span&gt; cut -f5 -d &lt;span class="s1"&gt;&amp;#39; &amp;#39;&lt;/span&gt; &lt;span class="p"&gt;|&lt;/span&gt; grep -v &lt;span class="s1"&gt;&amp;#39;127.0.0.1&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Uitgaande UDP-verbindingen:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;netstat -aun &lt;span class="p"&gt;|&lt;/span&gt; tr -s &lt;span class="s1"&gt;&amp;#39; &amp;#39;&lt;/span&gt; &lt;span class="p"&gt;|&lt;/span&gt; cut -f5 -d &lt;span class="s1"&gt;&amp;#39; &amp;#39;&lt;/span&gt; &lt;span class="p"&gt;|&lt;/span&gt; grep -v &lt;span class="s1"&gt;&amp;#39;127.0.0.1&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Op nieuwere systemen is &lt;code&gt;netstat&lt;/code&gt; misschien niet geïnstalleerd; &lt;code&gt;ss -tn&lt;/code&gt; (TCP) en &lt;code&gt;ss -un&lt;/code&gt; (UDP) geven vergelijkbare uitvoer.&lt;/p&gt;</description></item><item><title>Kitty-terminal: mijn werkende configuratie</title><link>https://tlnd.org/nl/Linux/cli/kitty_terminal/</link><pubDate>Mon, 27 Feb 2023 14:12:45 +0100</pubDate><guid>https://tlnd.org/nl/Linux/cli/kitty_terminal/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/kitty_terminal/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;📦 &lt;em&gt;Het origineel staat in mijn GitHub-repository &lt;a href="https://github.com/Benjamin-Italiaander/kitty_terminal_working_config_example" class="external-link" target="_blank" rel="noopener"&gt;kitty_terminal_working_config_example&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-kitty-terminal-mijn-werkende-configuratie"&gt;🐱 Kitty-terminal: mijn werkende configuratie&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://sw.kovidgoyal.net/kitty/" class="external-link" target="_blank" rel="noopener"&gt;kitty&lt;/a&gt; is een snelle terminal voor Linux en macOS die de grafische kaart gebruikt. Ik ben overgestapt van GNOME Terminal + &lt;a href="https://zellij.dev/" class="external-link" target="_blank" rel="noopener"&gt;Zellij&lt;/a&gt;, omdat kitty alles kan waarvoor ik een multiplexer gebruikte (tabbladen, splitsingen, lay-outs) en nog veel meer: het toont afbeeldingen, maakt bestandsnamen klikbaar en heeft kleine ingebouwde hulpprogramma&amp;rsquo;s, de &lt;strong&gt;kittens&lt;/strong&gt;.&lt;/p&gt;</description></item></channel></rss>

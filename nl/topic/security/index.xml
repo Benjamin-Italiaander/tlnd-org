@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Beveiliging on Benjamin Italiaander</title><link>https://tlnd.org/nl/topic/security/</link><description>Recent content in Beveiliging on Benjamin Italiaander</description><generator>Hugo</generator><language>nl</language><lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tlnd.org/nl/topic/security/index.xml" rel="self" type="application/rss+xml"/><item><title>Contact</title><link>https://tlnd.org/nl/contact/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/contact/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/contact/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-contact"&gt;📬 Contact&lt;/h1&gt;
+&lt;p&gt;Je kunt me bereiken via:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;💼 &lt;strong&gt;&lt;a href="https://www.linkedin.com/in/italiaander" class="external-link" target="_blank" rel="noopener"&gt;LinkedIn&lt;/a&gt;&lt;/strong&gt;: stuur me een bericht&lt;/li&gt;
+&lt;li&gt;🐙 &lt;strong&gt;&lt;a href="https://github.com/Benjamin-Italiaander" class="external-link" target="_blank" rel="noopener"&gt;GitHub&lt;/a&gt;&lt;/strong&gt; en 🦊 &lt;strong&gt;&lt;a href="https://gitlab.com/italiaander" class="external-link" target="_blank" rel="noopener"&gt;GitLab&lt;/a&gt;&lt;/strong&gt;: open een issue voor alles over mijn code en notities&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="-iets-vertrouwelijks"&gt;🔐 Iets vertrouwelijks?&lt;/h2&gt;
+&lt;p&gt;Stuur me eerst een bericht op LinkedIn. Dan stuur ik je mijn publieke OpenPGP-sleutel en de vingerafdruk ervan, en controleren we die vingerafdruk samen via een tweede kanaal (persoonlijk, telefonisch of in een videogesprek). Daarna kan alleen ik lezen wat je stuurt.&lt;/p&gt;</description></item><item><title>Publieke-sleutelcryptografie — van de wiskunde naar SSH, PGP en HTTPS</title><link>https://tlnd.org/nl/math/public_key_cryptography/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/math/public_key_cryptography/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/math/public_key_cryptography/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-publieke-sleutelcryptografie-van-de-wiskunde-naar-ssh-pgp-en-https"&gt;🔑 Publieke-sleutelcryptografie: van de wiskunde naar SSH, PGP en HTTPS&lt;/h1&gt;
+&lt;p&gt;Hoe kunnen twee computers die elkaar nooit eerder hebben gezien een geheim afspreken terwijl iedereen meeluistert? Hoe bewijst een server dat hij echt de server is? En wat &lt;em&gt;doet&lt;/em&gt; je SSH-sleutel eigenlijk als je inlogt?&lt;/p&gt;
+&lt;p&gt;De meeste uitleg op internet geeft je óf de formules zonder de protocollen, óf de commando&amp;rsquo;s zonder de wiskunde. Deze serie verbindt de twee. Deel 1 bouwt de wiskunde op met &lt;strong&gt;kleine getallen die je met de hand kunt narekenen&lt;/strong&gt;. De andere delen volgen echte verbindingen, met echte uitvoer, en wijzen precies aan welke formule uit deel 1 het werk doet.&lt;/p&gt;</description></item><item><title>Publieke-sleutelcryptografie 1 — De wiskunde</title><link>https://tlnd.org/nl/math/public_key_cryptography/01_the_math/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/math/public_key_cryptography/01_the_math/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/math/public_key_cryptography/01_the_math/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-1-de-wiskunde-van-publieke-sleutelcryptografie"&gt;🔢 1. De wiskunde van publieke-sleutelcryptografie&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/math/public_key_cryptography/"&gt;Overzicht&lt;/a&gt; · Volgende: &lt;a href="https://tlnd.org/nl/math/public_key_cryptography/02_ssh/"&gt;2. SSH →&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Twee computers die elkaar nooit eerder hebben gezien, praten over een lijn waar iedereen op kan meeluisteren, en spreken toch een geheim af dat niemand anders kent. Dat klinkt onmogelijk, en het grootste deel van de geschiedenis was het dat ook. Sinds de jaren zeventig gebeurt het miljarden keren per dag: bij elke SSH-login, elke HTTPS-pagina, elke ondertekende software-update.&lt;/p&gt;</description></item><item><title>Publieke-sleutelcryptografie 2 — Hoe een SSH-verbinding wordt opgebouwd</title><link>https://tlnd.org/nl/math/public_key_cryptography/02_ssh/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/math/public_key_cryptography/02_ssh/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/math/public_key_cryptography/02_ssh/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s en de uitvoer zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-2-hoe-een-ssh-verbinding-wordt-opgebouwd"&gt;🔐 2. Hoe een SSH-verbinding wordt opgebouwd&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/math/public_key_cryptography/01_the_math/"&gt;← 1. De wiskunde&lt;/a&gt; · &lt;a href="https://tlnd.org/nl/math/public_key_cryptography/"&gt;Overzicht&lt;/a&gt; · Volgende: &lt;a href="https://tlnd.org/nl/math/public_key_cryptography/03_pgp/"&gt;3. OpenPGP →&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;In &lt;a href="https://tlnd.org/nl/math/public_key_cryptography/01_the_math/"&gt;deel 1&lt;/a&gt; zagen we de bouwstenen: Diffie–Hellman op elliptische krommen, handtekeningen, en de hybride met ML-KEM. Hier volgen we één echte verbinding, &lt;code&gt;ssh git@github.com&lt;/code&gt;, van de eerste byte tot het moment dat je bent ingelogd. Elke logregel op deze pagina is echte uitvoer van &lt;code&gt;ssh -vv&lt;/code&gt; (OpenSSH 10.2, november 2026), ingekort.&lt;/p&gt;</description></item><item><title>Publieke-sleutelcryptografie 3 — Hoe OpenPGP (GnuPG) versleutelt en ondertekent</title><link>https://tlnd.org/nl/math/public_key_cryptography/03_pgp/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/math/public_key_cryptography/03_pgp/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/math/public_key_cryptography/03_pgp/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s en de uitvoer zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-3-hoe-openpgp-versleutelt-en-ondertekent"&gt;✉️ 3. Hoe OpenPGP versleutelt en ondertekent&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/math/public_key_cryptography/02_ssh/"&gt;← 2. SSH&lt;/a&gt; · &lt;a href="https://tlnd.org/nl/math/public_key_cryptography/"&gt;Overzicht&lt;/a&gt; · Volgende: &lt;a href="https://tlnd.org/nl/math/public_key_cryptography/04_tls_wireguard_fido2_signal/"&gt;4. TLS, WireGuard, FIDO2 en Signal →&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/math/public_key_cryptography/02_ssh/"&gt;SSH&lt;/a&gt; heeft een live verbinding: beide kanten zijn online en kunnen heen en weer een Diffie–Hellman-uitwisseling doen. &lt;strong&gt;E-mail en bestanden hebben dat niet.&lt;/strong&gt; Als je een bestand voor Bob versleutelt, ligt Bob misschien te slapen, en leest hij het misschien pas over vijf jaar. Er is geen &amp;ldquo;heen en weer&amp;rdquo;; je hebt één kans.&lt;/p&gt;</description></item><item><title>Publieke-sleutelcryptografie 4 — TLS, WireGuard, FIDO2 en Signal</title><link>https://tlnd.org/nl/math/public_key_cryptography/04_tls_wireguard_fido2_signal/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/math/public_key_cryptography/04_tls_wireguard_fido2_signal/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/math/public_key_cryptography/04_tls_wireguard_fido2_signal/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s, de uitvoer en de configuratie zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-4-tls-wireguard-fido2-en-signal"&gt;🌐 4. TLS, WireGuard, FIDO2 en Signal&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/math/public_key_cryptography/03_pgp/"&gt;← 3. OpenPGP&lt;/a&gt; · &lt;a href="https://tlnd.org/nl/math/public_key_cryptography/"&gt;Overzicht&lt;/a&gt; · Volgende: &lt;a href="https://tlnd.org/nl/math/public_key_cryptography/05_smime/"&gt;5. S/MIME →&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/math/public_key_cryptography/02_ssh/"&gt;SSH&lt;/a&gt; en &lt;a href="https://tlnd.org/nl/math/public_key_cryptography/03_pgp/"&gt;OpenPGP&lt;/a&gt; gebruiken dezelfde bouwstenen uit &lt;a href="https://tlnd.org/nl/math/public_key_cryptography/01_the_math/"&gt;deel 1&lt;/a&gt;, maar combineren ze anders, omdat ze verschillende problemen oplossen. Vier andere protocollen die je elke dag gebruikt maken de verschillen nog duidelijker. Per protocol: welk probleem het oplost, en welke ontwerpkeuze daaruit volgt.&lt;/p&gt;</description></item><item><title>Publieke-sleutelcryptografie 5 — S/MIME: e-mailversleuteling met certificaten</title><link>https://tlnd.org/nl/math/public_key_cryptography/05_smime/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/math/public_key_cryptography/05_smime/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/math/public_key_cryptography/05_smime/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-5-smime-e-mailversleuteling-met-certificaten"&gt;✉️ 5. S/MIME: e-mailversleuteling met certificaten&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/math/public_key_cryptography/04_tls_wireguard_fido2_signal/"&gt;← 4. TLS, WireGuard, FIDO2 en Signal&lt;/a&gt; · &lt;a href="https://tlnd.org/nl/math/public_key_cryptography/"&gt;Overzicht&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Er zijn twee standaarden om e-mail te ondertekenen en te versleutelen: &lt;strong&gt;OpenPGP&lt;/strong&gt; (&lt;a href="https://tlnd.org/nl/math/public_key_cryptography/03_pgp/"&gt;deel 3&lt;/a&gt;) en &lt;strong&gt;S/MIME&lt;/strong&gt;. Ze gebruiken dezelfde wiskunde. Het grote verschil zit in het antwoord op de vraag die elk protocol moet beantwoorden: &lt;em&gt;van wie is deze sleutel?&lt;/em&gt; OpenPGP laat mensen voor elkaar instaan (of je controleert zelf een vingerafdruk); S/MIME gebruikt &lt;strong&gt;certificaten van een certificaatautoriteit&lt;/strong&gt;, precies zoals HTTPS (&lt;a href="https://tlnd.org/nl/math/public_key_cryptography/04_tls_wireguard_fido2_signal/"&gt;deel 4&lt;/a&gt;). Daardoor is S/MIME de keuze van bedrijven, overheden en universiteiten: het zit ingebouwd in Outlook, Apple Mail, Thunderbird en de meeste telefoons, en een organisatie kan certificaten centraal uitdelen.&lt;/p&gt;</description></item><item><title>Een SSH-server beveiligen: sshd, firewall en fail2ban</title><link>https://tlnd.org/nl/Linux/ssh/ssh_server_hardening/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/ssh/ssh_server_hardening/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/ssh/ssh_server_hardening/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-een-ssh-server-beveiligen"&gt;🛡️ Een SSH-server beveiligen&lt;/h1&gt;
+&lt;p&gt;Elke server met poort 22 open naar internet krijgt duizenden inlogpogingen per dag. Met deze vier stappen worden die onschadelijk.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;⚠️ &lt;strong&gt;Houd je huidige SSH-sessie open&lt;/strong&gt; terwijl je deze instellingen verandert, en test met een &lt;strong&gt;tweede&lt;/strong&gt; sessie. Gaat er iets mis, dan kun je het nog herstellen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h2 id="1-log-eerst-in-met-een-sleutel"&gt;1. Log eerst in met een sleutel&lt;/h2&gt;
+&lt;p&gt;Zorg dat je met een SSH-sleutel kunt inloggen voordat je wachtwoorden uitzet:&lt;/p&gt;</description></item><item><title>Hoe een TOTP-code wordt berekend</title><link>https://tlnd.org/nl/math/totp_explained/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/math/totp_explained/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/math/totp_explained/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-hoe-een-totp-code-wordt-berekend"&gt;🔢 Hoe een TOTP-code wordt berekend&lt;/h1&gt;
+&lt;p&gt;De zes cijfers in je authenticator-app (of op je &lt;a href="https://tlnd.org/nl/Linux/yubikey/03_totp_oath/"&gt;YubiKey&lt;/a&gt;, of van &lt;a href="https://tlnd.org/nl/Linux/bash_otp_generator/"&gt;oathtool in de terminal&lt;/a&gt;) zijn niet willekeurig. Ze worden berekend uit twee dingen: een &lt;strong&gt;gedeeld geheim&lt;/strong&gt; en &lt;strong&gt;de huidige tijd&lt;/strong&gt;. Je telefoon en de server doen allebei dezelfde berekening, dus krijgen ze dezelfde code zonder ooit met elkaar te praten.&lt;/p&gt;</description></item><item><title>YubiKey 9 — Schijfversleuteling (LUKS) en Git-ondertekening</title><link>https://tlnd.org/nl/Linux/yubikey/09_luks_and_git_signing/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/09_luks_and_git_signing/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/09_luks_and_git_signing/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="9-schijfversleuteling-luks-en-git-ondertekening"&gt;9. Schijfversleuteling (LUKS) en Git-ondertekening&lt;/h1&gt;
+&lt;p&gt;Nog twee dingen die je YubiKey kan met &lt;strong&gt;FIDO2&lt;/strong&gt;, dezelfde functie die je in &lt;a href="https://tlnd.org/nl/Linux/yubikey/04_ssh_fido2/"&gt;hoofdstuk 4 voor SSH&lt;/a&gt; gebruikte:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Je versleutelde schijf ontgrendelen&lt;/strong&gt; bij het opstarten: sleutel erin, FIDO2-PIN typen, aanraken. Geen lange wachtwoordzin meer.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Je Git-commits ondertekenen&lt;/strong&gt;, zodat iedereen (en GitHub) kan zien dat een commit echt van jou komt.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Voordat je begint: je hebt een FIDO2-PIN nodig (&lt;a href="https://tlnd.org/nl/Linux/yubikey/02_first_time_setup/"&gt;hoofdstuk 2&lt;/a&gt;), en liefst een &lt;strong&gt;tweede YubiKey&lt;/strong&gt; als reserve.&lt;/p&gt;</description></item><item><title>Best practice: een SSH-sleutelpaar maken</title><link>https://tlnd.org/nl/Linux/ssh/ssh_keygen/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/ssh/ssh_keygen/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/ssh/ssh_keygen/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;img src="https://tlnd.org/Linux/ssh/ssh-150x150.png" alt="ssh 150x150" title="ssh-150x150.png" loading="lazy" decoding="async"&gt;&lt;/p&gt;
+&lt;h3 id="inleiding"&gt;Inleiding&lt;/h3&gt;
+&lt;p&gt;Een korte best-practice-handleiding voor het maken van een SSH-sleutelpaar op de Linux-commandoregel.&lt;/p&gt;
+&lt;p&gt;Een publiek/privé-sleutelpaar is een paar wiskundig verwante sleutels dat in asymmetrische cryptografie wordt gebruikt voor authenticatie, digitale handtekeningen of het afspreken van sleutels. Zoals de naam al zegt, wordt de privésleutel gebruikt door de eigenaar van het sleutelpaar, blijft hij geheim en moet hij altijd beschermd worden. De publieke sleutel mag je openbaar maken; de andere partij gebruikt die om het protocol af te ronden of om te controleren wat met de privésleutel is gedaan.&lt;/p&gt;</description></item><item><title>E-mailmeldingen bij inloggen met PAM</title><link>https://tlnd.org/nl/Linux/ssh/login_notification/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/ssh/login_notification/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/ssh/login_notification/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; Het script zelf is niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="e-mailmeldingen-bij-inloggen-op-linux-met-pam"&gt;E-mailmeldingen bij inloggen op Linux met PAM&lt;/h1&gt;
+&lt;p&gt;Deze opzet stuurt een e-mail zodra iemand via SSH of op een lokale console inlogt op het Linux-systeem.&lt;/p&gt;
+&lt;p&gt;Handig voor:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Onverwachte toegang opmerken&lt;/li&gt;
+&lt;li&gt;Servers op afstand in de gaten houden&lt;/li&gt;
+&lt;li&gt;Beveiligingsaudits&lt;/li&gt;
+&lt;li&gt;Meldingen in je homelab&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id="het-benodigde-mailprogramma-installeren"&gt;Het benodigde mailprogramma installeren&lt;/h2&gt;
+&lt;p&gt;Installeer een eenvoudige mailclient:&lt;/p&gt;</description></item><item><title>OpenPGP / GnuPG-spiekbriefje</title><link>https://tlnd.org/nl/Linux/OpenPGP_GnuPG_cheat_sheet/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/OpenPGP_GnuPG_cheat_sheet/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/OpenPGP_GnuPG_cheat_sheet/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="een-korte-lijst-met-belangrijke-commandos-die-ik-met-gnupg-gebruik"&gt;Een korte lijst met belangrijke commando&amp;rsquo;s die ik met GnuPG gebruik&lt;/h1&gt;
+&lt;h2 id="yubikey-en-gnupg-openpgp--gpg"&gt;YubiKey en GnuPG (OpenPGP / gpg)&lt;/h2&gt;
+&lt;p&gt;Begin met:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;# open the card menu for your YubiKey
+gpg --card-edit
+
+# Now enter the admin command
+gpg/card&amp;gt; admin
+
+# Now enter help to see all available commands
+gpg/card&amp;gt; help
+quit quit this menu
+admin show admin commands
+help show this help
+list list all available data
+name change card holder&amp;#39;s name
+url change URL to retrieve key
+fetch fetch the key specified in the card URL
+login change the login name
+lang change the language preferences
+salutation change card holder&amp;#39;s salutation
+cafpr change a CA fingerprint
+forcesig toggle the signature force PIN flag
+generate generate new keys
+passwd menu to change or unblock the PIN
+verify verify the PIN and list all data
+unblock unblock the PIN using a Reset Code
+factory-reset destroy all keys and data
+kdf-setup setup KDF for PIN authentication
+key-attr change the key attribute
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Toon alle sleutels op een YubiKey, inclusief hun keygrips:&lt;/p&gt;</description></item><item><title>OTP-generator in Bash</title><link>https://tlnd.org/nl/Linux/bash_otp_generator/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/bash_otp_generator/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/bash_otp_generator/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="een-otpmfa-tool-maken-in-de-bash-terminal"&gt;Een OTP/MFA-tool maken in de Bash-terminal&lt;/h1&gt;
+&lt;p&gt;Ik was &lt;strong&gt;Google Authenticator&lt;/strong&gt; zat, dus zocht ik een eenvoudige manier om zelf &lt;strong&gt;OTP-codes (eenmalige wachtwoorden)&lt;/strong&gt; te maken, direct in &lt;strong&gt;Bash&lt;/strong&gt;.
+Vervang de voorbeeldtekst hieronder (&lt;code&gt;JHJH...&lt;/code&gt;) door je eigen geheime sleutel.&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;/usr/bin/oathtool -b --totp &lt;span class="s1"&gt;&amp;#39;JHJHJHJHJHJHJHJHJHJHJHJHJ&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Wil je de code meteen naar je klembord kopiëren, gebruik dan &lt;strong&gt;xclip&lt;/strong&gt;:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;/usr/bin/oathtool -b --totp &lt;span class="s1"&gt;&amp;#39;JHJHJHJHJHJHJHJHJHJHJHJHJ&amp;#39;&lt;/span&gt; &lt;span class="p"&gt;|&lt;/span&gt; xclip -selection c
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Zo heb je eenvoudig je eigen OTP-generator in de terminal.&lt;/p&gt;</description></item><item><title>Rechten voor SSH-bestanden</title><link>https://tlnd.org/nl/Linux/ssh/chmod_ssh_files/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/ssh/chmod_ssh_files/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/ssh/chmod_ssh_files/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="rechten-voor-ssh-bestanden"&gt;Rechten voor SSH-bestanden&lt;/h1&gt;
+&lt;table&gt;
+ &lt;thead&gt;
+ &lt;tr&gt;
+ &lt;th&gt;Wat&lt;/th&gt;
+ &lt;th&gt;Pad&lt;/th&gt;
+ &lt;th&gt;chmod&lt;/th&gt;
+ &lt;th&gt;Resultaat&lt;/th&gt;
+ &lt;/tr&gt;
+ &lt;/thead&gt;
+ &lt;tbody&gt;
+ &lt;tr&gt;
+ &lt;td&gt;SSH-map&lt;/td&gt;
+ &lt;td&gt;&lt;code&gt;~/.ssh&lt;/code&gt;&lt;/td&gt;
+ &lt;td&gt;700&lt;/td&gt;
+ &lt;td&gt;&lt;code&gt;drwx------&lt;/code&gt;&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;Publieke sleutel&lt;/td&gt;
+ &lt;td&gt;&lt;code&gt;~/.ssh/id_ed25519.pub&lt;/code&gt;&lt;/td&gt;
+ &lt;td&gt;644&lt;/td&gt;
+ &lt;td&gt;&lt;code&gt;-rw-r--r--&lt;/code&gt;&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;Privésleutel&lt;/td&gt;
+ &lt;td&gt;&lt;code&gt;~/.ssh/id_ed25519&lt;/code&gt;&lt;/td&gt;
+ &lt;td&gt;600&lt;/td&gt;
+ &lt;td&gt;&lt;code&gt;-rw-------&lt;/code&gt;&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;Toegestane sleutels&lt;/td&gt;
+ &lt;td&gt;&lt;code&gt;~/.ssh/authorized_keys&lt;/code&gt;&lt;/td&gt;
+ &lt;td&gt;600&lt;/td&gt;
+ &lt;td&gt;&lt;code&gt;-rw-------&lt;/code&gt;&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;Configuratie&lt;/td&gt;
+ &lt;td&gt;&lt;code&gt;~/.ssh/config&lt;/code&gt;&lt;/td&gt;
+ &lt;td&gt;600&lt;/td&gt;
+ &lt;td&gt;&lt;code&gt;-rw-------&lt;/code&gt;&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id="thuismap"&gt;Thuismap&lt;/h2&gt;
+&lt;p&gt;Je thuismap mag niet schrijfbaar zijn voor anderen, anders weigert SSH je sleutels. 755 (&lt;code&gt;drwxr-xr-x&lt;/code&gt;) is het maximum:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;chmod g-w,o-w ~
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Dat geldt voor al je andere sleutels ook, zoals &lt;code&gt;~/.ssh/id_rsa&lt;/code&gt; (oudere RSA-sleutels) of &lt;code&gt;~/.ssh/yubikey&lt;/code&gt;: privésleutels 600, publieke sleutels 644. Alles in één keer goedzetten:&lt;/p&gt;</description></item><item><title>YubiKey op Linux — veilig beginnen</title><link>https://tlnd.org/nl/Linux/yubikey/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-yubikey-op-linux--veilig-beginnen"&gt;🔐 YubiKey op Linux — veilig beginnen&lt;/h1&gt;
+&lt;p&gt;Een praktische handleiding voor het gebruik van een YubiKey vanaf de Linux-commandoregel.
+De commando&amp;rsquo;s staan erbij voor &lt;strong&gt;Debian/Ubuntu&lt;/strong&gt; (&lt;code&gt;apt&lt;/code&gt;) en &lt;strong&gt;Fedora&lt;/strong&gt; (&lt;code&gt;dnf&lt;/code&gt;).&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Hardwaretokens kunnen je beveiliging naar een heel hoog niveau tillen — &lt;strong&gt;maar alleen als ze goed zijn ingesteld en goed worden gebruikt.&lt;/strong&gt;
+Een slecht ingesteld token geeft je &lt;em&gt;schijnveiligheid&lt;/em&gt;, geen echte bescherming.&lt;/p&gt;</description></item><item><title>YubiKey 1 — Installatie (Debian/Ubuntu en Fedora)</title><link>https://tlnd.org/nl/Linux/yubikey/01_installation/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/01_installation/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/01_installation/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="1-installatie"&gt;1. Installatie&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/Linux/yubikey/"&gt;← Terug naar het overzicht&lt;/a&gt; · Volgende: &lt;a href="https://tlnd.org/nl/Linux/yubikey/02_first_time_setup/"&gt;2. Eerste instelling →&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Doel:&lt;/strong&gt; de software installeren, de smartcard-daemon starten en je YubiKey zien met &lt;code&gt;ykman info&lt;/code&gt; en &lt;code&gt;gpg --card-status&lt;/code&gt;.&lt;/p&gt;
+&lt;table&gt;
+ &lt;thead&gt;
+ &lt;tr&gt;
+ &lt;th&gt;Pakket&lt;/th&gt;
+ &lt;th&gt;Wat het is&lt;/th&gt;
+ &lt;/tr&gt;
+ &lt;/thead&gt;
+ &lt;tbody&gt;
+ &lt;tr&gt;
+ &lt;td&gt;GnuPG (&lt;code&gt;gnupg2&lt;/code&gt;)&lt;/td&gt;
+ &lt;td&gt;De universele crypto-engine (OpenPGP)&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;scdaemon&lt;/td&gt;
+ &lt;td&gt;Smartcard-daemon voor GnuPG&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;pcsc-lite / pcscd&lt;/td&gt;
+ &lt;td&gt;PC/SC-smartcard-daemon (praat met de YubiKey)&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;yubikey-manager&lt;/td&gt;
+ &lt;td&gt;&lt;code&gt;ykman&lt;/code&gt;, de CLI voor de YubiKey&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;pcsc-tools&lt;/td&gt;
+ &lt;td&gt;&lt;code&gt;pcsc_scan&lt;/code&gt;, handig bij het zoeken naar fouten&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;hr&gt;
+&lt;h2 id="11-debian--ubuntu"&gt;1.1 Debian / Ubuntu&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo apt update
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo apt install gnupg2 scdaemon pcscd pcsc-tools yubikey-manager yubikey-personalization pipx
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now pcscd.socket
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Optioneel (alleen Ubuntu) — nieuwere Yubico-pakketten uit de officiële PPA:&lt;/p&gt;</description></item><item><title>YubiKey 2 — Eerste instelling (het absolute minimum)</title><link>https://tlnd.org/nl/Linux/yubikey/02_first_time_setup/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/02_first_time_setup/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/02_first_time_setup/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="2-eerste-instelling--het-absolute-minimum"&gt;2. Eerste instelling — het absolute minimum&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/Linux/yubikey/01_installation/"&gt;← 1. Installatie&lt;/a&gt; · &lt;a href="https://tlnd.org/nl/Linux/yubikey/"&gt;Overzicht&lt;/a&gt; · Volgende: &lt;a href="https://tlnd.org/nl/Linux/yubikey/03_totp_oath/"&gt;3. TOTP-codes →&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Elke YubiKey verlaat de fabriek met &lt;strong&gt;dezelfde, openbaar bekende standaardwaarden&lt;/strong&gt;. Zolang je die niet verandert, kan iedereen die je sleutel in handen heeft hem gebruiken.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;✅ Loop deze checklist door voor &lt;strong&gt;elke&lt;/strong&gt; YubiKey die je hebt, ook de reservesleutel.&lt;/p&gt;</description></item><item><title>YubiKey 3 — TOTP-codes (OATH)</title><link>https://tlnd.org/nl/Linux/yubikey/03_totp_oath/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/03_totp_oath/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/03_totp_oath/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="3-totp-codes-oath"&gt;3. TOTP-codes (OATH)&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/Linux/yubikey/02_first_time_setup/"&gt;← 2. Eerste instelling&lt;/a&gt; · &lt;a href="https://tlnd.org/nl/Linux/yubikey/"&gt;Overzicht&lt;/a&gt; · Volgende: &lt;a href="https://tlnd.org/nl/Linux/yubikey/04_ssh_fido2/"&gt;4. SSH met FIDO2 →&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Doel:&lt;/strong&gt; je authenticatorcodes (GitHub, Google, …) op de YubiKey bewaren in plaats van (of naast) je telefoon.&lt;/p&gt;
+&lt;h3 id="waarom-een-bestaand-totp-geheim-kopiëren"&gt;Waarom een bestaand TOTP-geheim kopiëren?&lt;/h3&gt;
+&lt;p&gt;Als een website je een QR-code laat zien, toont hij ook een geheim als tekst (Base32, bijvoorbeeld &lt;code&gt;JBSWY3DPEHPK3PXP&lt;/code&gt;). Zet je &lt;strong&gt;datzelfde geheim&lt;/strong&gt; op meerdere YubiKeys (en/of in een authenticator-app), dan geven ze allemaal dezelfde codes — zo heb je een reserve.&lt;/p&gt;</description></item><item><title>YubiKey 4 — SSH met FIDO2</title><link>https://tlnd.org/nl/Linux/yubikey/04_ssh_fido2/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/04_ssh_fido2/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/04_ssh_fido2/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="4-ssh-met-fido2"&gt;4. SSH met FIDO2&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/Linux/yubikey/03_totp_oath/"&gt;← 3. TOTP-codes&lt;/a&gt; · &lt;a href="https://tlnd.org/nl/Linux/yubikey/"&gt;Overzicht&lt;/a&gt; · Volgende: &lt;a href="https://tlnd.org/nl/Linux/yubikey/05_openpgp_gpg_ssh/"&gt;5. OpenPGP →&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Doel:&lt;/strong&gt; een SSH-sleutel waarvan het privédeel de YubiKey nooit verlaat. Dit is de &lt;strong&gt;eenvoudigste&lt;/strong&gt; veilige manier om SSH met een YubiKey te gebruiken. (OpenPGP, hoofdstuk 5, is flexibeler maar ingewikkelder.)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Voordat je begint:&lt;/strong&gt; rond &lt;a href="https://tlnd.org/nl/Linux/yubikey/02_first_time_setup/"&gt;hoofdstuk 2&lt;/a&gt; af — in elk geval de FIDO2-PIN. Je moet het verschil tussen een privésleutel en een publieke sleutel kennen.&lt;/p&gt;</description></item><item><title>YubiKey 5 — OpenPGP: GPG en SSH</title><link>https://tlnd.org/nl/Linux/yubikey/05_openpgp_gpg_ssh/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/05_openpgp_gpg_ssh/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/05_openpgp_gpg_ssh/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="5-openpgp--gpg--ssh"&gt;5. OpenPGP — GPG + SSH&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/Linux/yubikey/04_ssh_fido2/"&gt;← 4. SSH met FIDO2&lt;/a&gt; · &lt;a href="https://tlnd.org/nl/Linux/yubikey/"&gt;Overzicht&lt;/a&gt; · Volgende: &lt;a href="https://tlnd.org/nl/Linux/yubikey/06_age_piv/"&gt;6. Versleutelen met age →&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Doel:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;een GPG-&lt;strong&gt;hoofdsleutel&lt;/strong&gt; die offline wordt bewaard,&lt;/li&gt;
+&lt;li&gt;drie &lt;strong&gt;subsleutels&lt;/strong&gt; (ondertekenen, versleutelen, authenticeren) op de YubiKey,&lt;/li&gt;
+&lt;li&gt;SSH-logins via &lt;code&gt;gpg-agent&lt;/code&gt; met de authenticatie-subsleutel,&lt;/li&gt;
+&lt;li&gt;SSH via meerdere hops met &lt;code&gt;ProxyJump&lt;/code&gt; (zonder agent forwarding).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Voordat je begint:&lt;/strong&gt; &lt;a href="https://tlnd.org/nl/Linux/yubikey/01_installation/"&gt;hoofdstuk 1&lt;/a&gt; (inclusief Fedora-stap 5 voor de shellinstellingen).&lt;/p&gt;</description></item><item><title>YubiKey 7 — Inloggen op Linux met PAM (sudo, bureaublad, TTY)</title><link>https://tlnd.org/nl/Linux/yubikey/07_linux_login_pam/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/07_linux_login_pam/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/07_linux_login_pam/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="7-inloggen-op-linux-met-pam-sudo-bureaublad-tty"&gt;7. Inloggen op Linux met PAM (sudo, bureaublad, TTY)&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/Linux/yubikey/06_age_piv/"&gt;← 6. Versleutelen met age&lt;/a&gt; · &lt;a href="https://tlnd.org/nl/Linux/yubikey/"&gt;Overzicht&lt;/a&gt; · Volgende: &lt;a href="https://tlnd.org/nl/Linux/yubikey/08_troubleshooting/"&gt;8. Problemen oplossen →&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Doel:&lt;/strong&gt; je YubiKey (aanraken) verplicht maken voor &lt;code&gt;sudo&lt;/code&gt;, &lt;code&gt;su&lt;/code&gt;, het inloggen op het bureaublad (GDM) en op een TTY, met &lt;code&gt;pam_u2f&lt;/code&gt; (FIDO2/U2F).&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;🚨 &lt;strong&gt;Je kunt jezelf buitensluiten.&lt;/strong&gt; Houd een &lt;strong&gt;root-shell open in een tweede terminal&lt;/strong&gt; (&lt;code&gt;sudo -i&lt;/code&gt;) terwijl je PAM-bestanden aanpast, en test voordat je uitlogt. Gaat er iets mis, verwijder dan de regel die je hebt toegevoegd.&lt;/p&gt;</description></item><item><title>YubiKey 8 — Problemen oplossen</title><link>https://tlnd.org/nl/Linux/yubikey/08_troubleshooting/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/08_troubleshooting/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/08_troubleshooting/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="8-problemen-oplossen"&gt;8. Problemen oplossen&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/Linux/yubikey/07_linux_login_pam/"&gt;← 7. Inloggen op Linux&lt;/a&gt; · &lt;a href="https://tlnd.org/nl/Linux/yubikey/"&gt;Overzicht&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="-snelle-controles"&gt;🧪 Snelle controles&lt;/h2&gt;
+&lt;p&gt;Doe deze eerst — ze laten zien waar het probleem zit:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;lsusb &lt;span class="p"&gt;|&lt;/span&gt; grep -i yubi &lt;span class="c1"&gt;# is the key on USB?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;systemctl status pcscd.socket &lt;span class="c1"&gt;# is the smartcard daemon running?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ykman info &lt;span class="c1"&gt;# can ykman talk to it?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;gpg --card-status &lt;span class="c1"&gt;# can GnuPG talk to it?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;gpg -K &lt;span class="c1"&gt;# ssb&amp;gt; = subkey on the YubiKey&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;echo&lt;/span&gt; &lt;span class="nv"&gt;$SSH_AUTH_SOCK&lt;/span&gt; &lt;span class="c1"&gt;# which SSH agent is used?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ssh-add -L &lt;span class="c1"&gt;# which keys does the agent offer?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ssh -vvv host &lt;span class="c1"&gt;# what happens during login?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
+&lt;h2 id="de-yubikey-wordt-niet-gevonden"&gt;De YubiKey wordt niet gevonden&lt;/h2&gt;
+&lt;h3 id="gpg---card-status--no-such-device--card-not-present"&gt;&lt;code&gt;gpg --card-status&lt;/code&gt; → &lt;em&gt;No such device&lt;/em&gt; / &lt;em&gt;Card not present&lt;/em&gt;&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Draait &lt;code&gt;pcscd&lt;/code&gt;?
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now pcscd.socket
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Herstart scdaemon:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;gpgconf --kill scdaemon
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;gpg --card-status
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Laat scdaemon &lt;code&gt;pcscd&lt;/code&gt; gebruiken in plaats van een eigen USB-driver — voeg toe aan &lt;code&gt;~/.gnupg/scdaemon.conf&lt;/code&gt;:
+&lt;pre tabindex="0"&gt;&lt;code class="language-conf" data-lang="conf"&gt;disable-ccid
+&lt;/code&gt;&lt;/pre&gt;en daarna &lt;code&gt;gpgconf --kill scdaemon&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fedora:&lt;/strong&gt; &lt;em&gt;access denied&lt;/em&gt; van polkit → voeg de polkit-regel uit &lt;a href="https://tlnd.org/nl/Linux/yubikey/01_installation/"&gt;1.2 stap 4&lt;/a&gt; toe.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id="ykman-werkt-maar-gpg-niet-of-andersom"&gt;&lt;code&gt;ykman&lt;/code&gt; werkt maar &lt;code&gt;gpg&lt;/code&gt; niet (of andersom)&lt;/h3&gt;
+&lt;p&gt;Er kan maar één programma tegelijk de kaart gebruiken. Stop het andere:&lt;/p&gt;</description></item><item><title>Key Derivation Function</title><link>https://tlnd.org/nl/math/key_derivation_function/</link><pubDate>Fri, 28 Oct 2016 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/math/key_derivation_function/</guid><description>&lt;h1 id="key-derivation-function-kdf"&gt;Key Derivation Function (KDF)&lt;/h1&gt;
+&lt;h2 id="sleutelafleidingsfunctie"&gt;Sleutelafleidingsfunctie&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Cryptografie | Sleutelbeheer | Wachtwoordbeveiliging&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Een &lt;strong&gt;sleutelafleidingsfunctie&lt;/strong&gt; (&lt;em&gt;Key Derivation Function&lt;/em&gt;, afgekort &lt;strong&gt;KDF&lt;/strong&gt;) is een cryptografisch algoritme waarmee één of meerdere geheime sleutels worden afgeleid uit een bestaande geheime waarde.&lt;/p&gt;
+&lt;p&gt;Deze oorspronkelijke waarde kan bijvoorbeeld bestaan uit een hoofdsleutel (&lt;em&gt;master key&lt;/em&gt;), een wachtwoord of een wachtwoordzin (&lt;em&gt;passphrase&lt;/em&gt;).&lt;/p&gt;
+&lt;p&gt;KDF&amp;rsquo;s vormen een belangrijk onderdeel van moderne cryptografische systemen en worden onder andere gebruikt voor encryptie, authenticatie, wachtwoordbeveiliging en veilig sleutelbeheer.&lt;/p&gt;</description></item></channel></rss>

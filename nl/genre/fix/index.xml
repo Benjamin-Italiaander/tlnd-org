@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Oplossing on Benjamin Italiaander</title><link>https://tlnd.org/nl/genre/fix/</link><description>Recent content in Oplossing on Benjamin Italiaander</description><generator>Hugo</generator><language>nl</language><lastBuildDate>Tue, 18 Nov 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://tlnd.org/nl/genre/fix/index.xml" rel="self" type="application/rss+xml"/><item><title>Fetchmail OpenSSL-fout</title><link>https://tlnd.org/nl/Linux/fetchmail/openSSL_and_Fetchmail_part1/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/fetchmail/openSSL_and_Fetchmail_part1/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/fetchmail/openSSL_and_Fetchmail_part1/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;⚠️ &lt;strong&gt;Oude methode.&lt;/strong&gt; Huidige versies van fetchmail controleren het volledige certificaat in plaats van een MD5-vingerafdruk, zie &lt;a href="https://tlnd.org/nl/Linux/fetchmail/openSSL_and_Fetchmail_part2/"&gt;deel 2&lt;/a&gt;.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="fetchmail-meldt-een-openssl-fout"&gt;Fetchmail meldt een OpenSSL-fout&lt;/h1&gt;
+&lt;p&gt;Krijg je een OpenSSL-fout met fetchmail, maak dan een MD5-vingerafdruk van het servercertificaat om de OpenSSL-verbinding te valideren, en zet die in je bestand &lt;code&gt;~/.fetchmailrc&lt;/code&gt;. Zorg ook dat je een actuele versie van OpenSSL hebt.&lt;/p&gt;</description></item><item><title>Fetchmail OpenSSL-fout, deel 2</title><link>https://tlnd.org/nl/Linux/fetchmail/openSSL_and_Fetchmail_part2/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/fetchmail/openSSL_and_Fetchmail_part2/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/fetchmail/openSSL_and_Fetchmail_part2/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="fetchmail-openssl-fout-deel-2"&gt;Fetchmail OpenSSL-fout, deel 2&lt;/h1&gt;
+&lt;p&gt;Vroeger had fetchmail alleen de MD5-vingerafdruk van een SSL-certificaat nodig om het te valideren. Sinds Fedora 36 wil fetchmail de volledige certificaatketen en &lt;code&gt;c_rehash&lt;/code&gt;-links van de certificaten.&lt;/p&gt;
+&lt;p&gt;Dat stel je zo in.&lt;/p&gt;
+&lt;h2 id="het-domeincertificaat-ophalen"&gt;Het domeincertificaat ophalen&lt;/h2&gt;
+&lt;p&gt;Sla het domeincertificaat ergens op. In dit voorbeeld maken we een map in de thuismap en bewaren we het daar.&lt;/p&gt;</description></item><item><title>Firefox draait al</title><link>https://tlnd.org/nl/Linux/firefox/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/firefox/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/firefox/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="firefox-draait-al"&gt;Firefox draait al&lt;/h1&gt;
+&lt;p&gt;Krijg je bij het openen van Firefox de melding &lt;em&gt;&amp;ldquo;Firefox is al actief&amp;rdquo;&lt;/em&gt; (&lt;em&gt;&amp;ldquo;Firefox is already running&amp;rdquo;&lt;/em&gt;)? Sluit alle Firefox-vensters en probeer dit script. Het verwijdert de achtergebleven lockbestanden:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="cp"&gt;#!/bin/bash
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;find ~/.mozilla -name &lt;span class="s2"&gt;&amp;#34;*lock&amp;#34;&lt;/span&gt; -print0 &lt;span class="p"&gt;|&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="k"&gt;while&lt;/span&gt; &lt;span class="nv"&gt;IFS&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="nb"&gt;read&lt;/span&gt; -r -d &lt;span class="s1"&gt;&amp;#39;&amp;#39;&lt;/span&gt; file&lt;span class="p"&gt;;&lt;/span&gt; &lt;span class="k"&gt;do&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; &lt;span class="nb"&gt;echo&lt;/span&gt; &lt;span class="s2"&gt;&amp;#34;removing &lt;/span&gt;&lt;span class="nv"&gt;$file&lt;/span&gt;&lt;span class="s2"&gt;...&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; rm &lt;span class="s2"&gt;&amp;#34;&lt;/span&gt;&lt;span class="nv"&gt;$file&lt;/span&gt;&lt;span class="s2"&gt;&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="k"&gt;done&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Controleer eerst of Firefox echt gesloten is (&lt;code&gt;pgrep -a firefox&lt;/code&gt; toont niets).&lt;/p&gt;</description></item><item><title>GnuPG</title><link>https://tlnd.org/nl/Linux/GnuPG/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/GnuPG/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/GnuPG/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="the-gnu-privacy-guard"&gt;The GNU Privacy Guard&lt;/h1&gt;
+&lt;p&gt;Zo versleutel en ontsleutel je een bestand:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# encrypt a file&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;gpg -e -r someone@domain.tld file-to-encrypt.txt
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# decrypt a file&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;gpg -d -o secrets.txt file-to-encrypt.txt.gpg
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# encrypt with a password only (no keys needed)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;gpg -c file-to-encrypt.txt
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# sign a file, and check a signature&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;gpg --detach-sign file.tar.gz &lt;span class="c1"&gt;# creates file.tar.gz.sig&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;gpg --verify file.tar.gz.sig file.tar.gz
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
+&lt;h2 id="gpg-fout-onbruikbare-publieke-sleutel"&gt;GPG-fout: onbruikbare publieke sleutel&lt;/h2&gt;
+&lt;p&gt;Krijg je de volgende fout:&lt;/p&gt;</description></item><item><title>Toetsenbord werkt niet op een Fujitsu Lifebook met Fedora 36</title><link>https://tlnd.org/nl/Linux/fedora/Keyboard_not_working_on_Fujitsu_Lifebook_on_Fedora/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/fedora/Keyboard_not_working_on_Fujitsu_Lifebook_on_Fedora/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/fedora/Keyboard_not_working_on_Fujitsu_Lifebook_on_Fedora/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Na het installeren van Fedora Linux 36 op mijn Fujitsu Lifebook U7410 werkte het toetsenbord niet meer. Ik heb het opgelost door de GRUB-configuratie aan te passen.&lt;/p&gt;
+&lt;p&gt;Zet deze regel onderaan &lt;code&gt;/etc/default/grub&lt;/code&gt;:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-sh" data-lang="sh"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nv"&gt;GRUB_CMDLINE_LINUX&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="s2"&gt;&amp;#34;&lt;/span&gt;&lt;span class="nv"&gt;$GRUB_CMDLINE_LINUX&lt;/span&gt;&lt;span class="s2"&gt; i8042.reset i8042.nomux i8042.nopnp i8042.noloop&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Maak na het aanpassen de GRUB-configuratie opnieuw aan:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-sh" data-lang="sh"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;grub2-mkconfig -o &lt;span class="s2"&gt;&amp;#34;&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;readlink -e /etc/grub2.cfg&lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="s2"&gt;&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Start daarna opnieuw op.&lt;/p&gt;
+&lt;h2 id="makkelijker-op-het-huidige-fedora-grubby"&gt;Makkelijker op het huidige Fedora: grubby&lt;/h2&gt;
+&lt;p&gt;Met Fedora&amp;rsquo;s eigen tool voeg je kernelopties toe aan elke geïnstalleerde kernel, zonder bestanden te bewerken:&lt;/p&gt;</description></item><item><title>Verbinden met een Cisco-switch via SSH</title><link>https://tlnd.org/nl/Linux/ssh/cisco/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/ssh/cisco/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/ssh/cisco/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h3 id="inleiding"&gt;Inleiding&lt;/h3&gt;
+&lt;p&gt;Ik kreeg deze foutmelding toen ik met SSH wilde inloggen op mijn Cisco-switch.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Cisco&lt;/strong&gt;: SSH kan geen verbinding maken&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-text" data-lang="text"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Unable to negotiate with [hostname or ip] port 22: no matching key exchange method found. Their offer: diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1,diffie-hellman-group14-sha1
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Je lost dit op door de oude sleuteluitwisselingsmethode expliciet toe te staan:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ssh -o &lt;span class="nv"&gt;KexAlgorithms&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;+diffie-hellman-group1-sha1 &lt;span class="o"&gt;[&lt;/span&gt;hostname or ip&lt;span class="o"&gt;]&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;blockquote&gt;
+&lt;p&gt;⚠️ Deze SHA-1-algoritmes zijn verouderd en onveilig. Gebruik ze alleen voor oude netwerkapparatuur, het liefst op een apart beheernetwerk.&lt;/p&gt;</description></item><item><title>YubiKey 8 — Problemen oplossen</title><link>https://tlnd.org/nl/Linux/yubikey/08_troubleshooting/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/08_troubleshooting/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/08_troubleshooting/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="8-problemen-oplossen"&gt;8. Problemen oplossen&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/Linux/yubikey/07_linux_login_pam/"&gt;← 7. Inloggen op Linux&lt;/a&gt; · &lt;a href="https://tlnd.org/nl/Linux/yubikey/"&gt;Overzicht&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="-snelle-controles"&gt;🧪 Snelle controles&lt;/h2&gt;
+&lt;p&gt;Doe deze eerst — ze laten zien waar het probleem zit:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;lsusb &lt;span class="p"&gt;|&lt;/span&gt; grep -i yubi &lt;span class="c1"&gt;# is the key on USB?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;systemctl status pcscd.socket &lt;span class="c1"&gt;# is the smartcard daemon running?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ykman info &lt;span class="c1"&gt;# can ykman talk to it?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;gpg --card-status &lt;span class="c1"&gt;# can GnuPG talk to it?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;gpg -K &lt;span class="c1"&gt;# ssb&amp;gt; = subkey on the YubiKey&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;echo&lt;/span&gt; &lt;span class="nv"&gt;$SSH_AUTH_SOCK&lt;/span&gt; &lt;span class="c1"&gt;# which SSH agent is used?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ssh-add -L &lt;span class="c1"&gt;# which keys does the agent offer?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ssh -vvv host &lt;span class="c1"&gt;# what happens during login?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
+&lt;h2 id="de-yubikey-wordt-niet-gevonden"&gt;De YubiKey wordt niet gevonden&lt;/h2&gt;
+&lt;h3 id="gpg---card-status--no-such-device--card-not-present"&gt;&lt;code&gt;gpg --card-status&lt;/code&gt; → &lt;em&gt;No such device&lt;/em&gt; / &lt;em&gt;Card not present&lt;/em&gt;&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Draait &lt;code&gt;pcscd&lt;/code&gt;?
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now pcscd.socket
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Herstart scdaemon:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;gpgconf --kill scdaemon
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;gpg --card-status
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Laat scdaemon &lt;code&gt;pcscd&lt;/code&gt; gebruiken in plaats van een eigen USB-driver — voeg toe aan &lt;code&gt;~/.gnupg/scdaemon.conf&lt;/code&gt;:
+&lt;pre tabindex="0"&gt;&lt;code class="language-conf" data-lang="conf"&gt;disable-ccid
+&lt;/code&gt;&lt;/pre&gt;en daarna &lt;code&gt;gpgconf --kill scdaemon&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fedora:&lt;/strong&gt; &lt;em&gt;access denied&lt;/em&gt; van polkit → voeg de polkit-regel uit &lt;a href="https://tlnd.org/nl/Linux/yubikey/01_installation/"&gt;1.2 stap 4&lt;/a&gt; toe.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id="ykman-werkt-maar-gpg-niet-of-andersom"&gt;&lt;code&gt;ykman&lt;/code&gt; werkt maar &lt;code&gt;gpg&lt;/code&gt; niet (of andersom)&lt;/h3&gt;
+&lt;p&gt;Er kan maar één programma tegelijk de kaart gebruiken. Stop het andere:&lt;/p&gt;</description></item></channel></rss>

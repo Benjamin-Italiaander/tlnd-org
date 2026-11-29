@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Lokale AI on Benjamin Italiaander</title><link>https://tlnd.org/nl/topic/ai/</link><description>Recent content in Lokale AI on Benjamin Italiaander</description><generator>Hugo</generator><language>nl</language><lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tlnd.org/nl/topic/ai/index.xml" rel="self" type="application/rss+xml"/><item><title>Lokale AI met Ollama</title><link>https://tlnd.org/nl/Linux/ai/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/ai/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/ai/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-lokale-ai-met-ollama"&gt;🤖 Lokale AI met Ollama&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://ollama.com/" class="external-link" target="_blank" rel="noopener"&gt;Ollama&lt;/a&gt; draait grote taalmodellen (LLM&amp;rsquo;s) op je eigen computer. Niets wat je typt verlaat je computer, het werkt offline, en het kost niets per vraag. Ik gebruik het voor snelle vragen en voor code.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="1-installeren"&gt;1. Installeren&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -fsSL https://ollama.com/install.sh &lt;span class="p"&gt;|&lt;/span&gt; sh
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Dit installeert &lt;code&gt;ollama&lt;/code&gt; en een systemd-service die luistert op &lt;code&gt;http://localhost:11434&lt;/code&gt;. Met een grafische kaart van NVIDIA of AMD gebruikt het automatisch de GPU.&lt;/p&gt;</description></item></channel></rss>

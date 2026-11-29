@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Hardware on Benjamin Italiaander</title><link>https://tlnd.org/nl/topic/hardware/</link><description>Recent content in Hardware on Benjamin Italiaander</description><generator>Hugo</generator><language>nl</language><lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tlnd.org/nl/topic/hardware/index.xml" rel="self" type="application/rss+xml"/><item><title>YubiKey 9 — Schijfversleuteling (LUKS) en Git-ondertekening</title><link>https://tlnd.org/nl/Linux/yubikey/09_luks_and_git_signing/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/09_luks_and_git_signing/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/09_luks_and_git_signing/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="9-schijfversleuteling-luks-en-git-ondertekening"&gt;9. Schijfversleuteling (LUKS) en Git-ondertekening&lt;/h1&gt;
+&lt;p&gt;Nog twee dingen die je YubiKey kan met &lt;strong&gt;FIDO2&lt;/strong&gt;, dezelfde functie die je in &lt;a href="https://tlnd.org/nl/Linux/yubikey/04_ssh_fido2/"&gt;hoofdstuk 4 voor SSH&lt;/a&gt; gebruikte:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Je versleutelde schijf ontgrendelen&lt;/strong&gt; bij het opstarten: sleutel erin, FIDO2-PIN typen, aanraken. Geen lange wachtwoordzin meer.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Je Git-commits ondertekenen&lt;/strong&gt;, zodat iedereen (en GitHub) kan zien dat een commit echt van jou komt.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Voordat je begint: je hebt een FIDO2-PIN nodig (&lt;a href="https://tlnd.org/nl/Linux/yubikey/02_first_time_setup/"&gt;hoofdstuk 2&lt;/a&gt;), en liefst een &lt;strong&gt;tweede YubiKey&lt;/strong&gt; als reserve.&lt;/p&gt;</description></item><item><title>Schrijfsnelheid benchmarken</title><link>https://tlnd.org/nl/Linux/benchmark/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/benchmark/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/benchmark/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-de-schrijfsnelheid-van-een-schijf-benchmarken"&gt;💾 De schrijfsnelheid van een schijf benchmarken&lt;/h1&gt;
+&lt;p&gt;Soms wil je testen hoe snel een (netwerk)schijf schrijfacties aankan.&lt;/p&gt;
+&lt;p&gt;Een gebruikelijke methode:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Schrijf &lt;strong&gt;één groot bestand&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Splits het in &lt;strong&gt;veel kleine bestanden&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Meet hoe snel je ze kopieert met &lt;code&gt;rsync&lt;/code&gt; of &lt;code&gt;cp&lt;/code&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Waarom?
+Sommige opslagsystemen kunnen grote opeenvolgende schrijfacties prima aan, maar hebben moeite met veel kleine bestanden (metadata-overhead, IOPS-limieten, enzovoort).&lt;/p&gt;</description></item><item><title>Een gebruiker toegang geven tot seriële (TTY-)apparaten</title><link>https://tlnd.org/nl/Linux/bash_tricks/allow_tty/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/bash_tricks/allow_tty/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/bash_tricks/allow_tty/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="een-gebruiker-toegang-geven-tot-seriële-tty-apparaten"&gt;Een gebruiker toegang geven tot seriële (TTY-)apparaten&lt;/h1&gt;
+&lt;p&gt;Maak op Ubuntu de gebruiker aan en voeg die toe aan de groep &lt;code&gt;dialout&lt;/code&gt;. &lt;code&gt;dialout&lt;/code&gt; geeft normaal toegang tot seriële apparaten zoals &lt;code&gt;/dev/ttyUSB0&lt;/code&gt;, &lt;code&gt;/dev/ttyACM0&lt;/code&gt; en &lt;code&gt;/dev/ttyS0&lt;/code&gt;.&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# Create the user&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo adduser username
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# Allow access to serial/TTY devices&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo usermod -aG dialout username
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Controleer:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;groups username
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Je ziet dan zoiets als:&lt;/p&gt;</description></item><item><title>Eerste tapecommando's in Linux</title><link>https://tlnd.org/nl/Linux/backup/tape/first-tape-commands-in-linux/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/backup/tape/first-tape-commands-in-linux/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/backup/tape/first-tape-commands-in-linux/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="tape-autoloaders--drives-en--bibliotheken-beheren-vanuit-de-unixlinux-cli"&gt;Tape-autoloaders, -drives en -bibliotheken beheren vanuit de Unix/Linux-CLI&lt;/h1&gt;
+&lt;p&gt;De eerste stap bij het beheren van tapes in Linux is het gebruik van de commando&amp;rsquo;s &lt;code&gt;mt&lt;/code&gt; en &lt;code&gt;mtx&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Tools in dit artikel:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;lsscsi (toont SCSI-apparaten (of hosts) en NVMe-apparaten)&lt;/li&gt;
+&lt;li&gt;mt (bestuurt een magnetische tapedrive, uit het pakket mt-st): bedient de tapedrive, zoals het verplaatsen en uitwerpen van de tape en de drive-instellingen.&lt;/li&gt;
+&lt;li&gt;mtx (bestuurt SCSI-mediawisselaars): bedient tapebibliotheken (cartridges van vakken naar drives verplaatsen, enzovoort)&lt;/li&gt;
+&lt;li&gt;tar (een archiveringstool)&lt;/li&gt;
+&lt;li&gt;ltfs (Linear Tape File System)&lt;/li&gt;
+&lt;li&gt;sg3-utils (het pakket sg3_utils bevat tools die SCSI-commando&amp;rsquo;s naar apparaten sturen)&lt;/li&gt;
+&lt;li&gt;dd (bestanden omzetten en kopiëren)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id="let-op-de-eerste-keer-dat-je-een-lto-9-tape-laadt-start-een-kalibratie-die-tot-2-uur-kan-duren"&gt;Let op! De eerste keer dat je een LTO-9-tape laadt, start een kalibratie die tot 2 uur kan duren&lt;/h2&gt;
+&lt;p&gt;Als een LTO-9-tape voor het eerst in een LTO-9-drive wordt geladen, start de drive automatisch een tapekalibratie, waarbij de cartridge wordt geïnitialiseerd en doorgemeten.&lt;/p&gt;</description></item><item><title>Linux installeren op een Fujitsu Lifebook</title><link>https://tlnd.org/nl/Linux/fedora/Install_Linux_from_USB_on_fujitsu_lifebook/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/fedora/Install_Linux_from_USB_on_fujitsu_lifebook/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/fedora/Install_Linux_from_USB_on_fujitsu_lifebook/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ik wilde Fedora 36 vanaf USB installeren op mijn Fujitsu Lifebook U7410, maar hij wilde niet opstarten vanaf de USB-stick:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-text" data-lang="text"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;set_second_stage() failed: invalid Parameter
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Something has gone seriously wrong: shim_init() failed Invalid Parameter
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Je voorkomt dit probleem door de opstartbare USB-stick te maken met &lt;a href="https://www.ventoy.net/en/index.html" class="external-link" target="_blank" rel="noopener"&gt;Ventoy&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>OpenPGP / GnuPG-spiekbriefje</title><link>https://tlnd.org/nl/Linux/OpenPGP_GnuPG_cheat_sheet/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/OpenPGP_GnuPG_cheat_sheet/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/OpenPGP_GnuPG_cheat_sheet/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="een-korte-lijst-met-belangrijke-commandos-die-ik-met-gnupg-gebruik"&gt;Een korte lijst met belangrijke commando&amp;rsquo;s die ik met GnuPG gebruik&lt;/h1&gt;
+&lt;h2 id="yubikey-en-gnupg-openpgp--gpg"&gt;YubiKey en GnuPG (OpenPGP / gpg)&lt;/h2&gt;
+&lt;p&gt;Begin met:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;# open the card menu for your YubiKey
+gpg --card-edit
+
+# Now enter the admin command
+gpg/card&amp;gt; admin
+
+# Now enter help to see all available commands
+gpg/card&amp;gt; help
+quit quit this menu
+admin show admin commands
+help show this help
+list list all available data
+name change card holder&amp;#39;s name
+url change URL to retrieve key
+fetch fetch the key specified in the card URL
+login change the login name
+lang change the language preferences
+salutation change card holder&amp;#39;s salutation
+cafpr change a CA fingerprint
+forcesig toggle the signature force PIN flag
+generate generate new keys
+passwd menu to change or unblock the PIN
+verify verify the PIN and list all data
+unblock unblock the PIN using a Reset Code
+factory-reset destroy all keys and data
+kdf-setup setup KDF for PIN authentication
+key-attr change the key attribute
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Toon alle sleutels op een YubiKey, inclusief hun keygrips:&lt;/p&gt;</description></item><item><title>Verbinden met de seriële console van een Dell S4048 in Linux</title><link>https://tlnd.org/nl/Linux/RS232/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/RS232/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/RS232/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="verbinden-met-een-seriële-console-in-linux"&gt;Verbinden met een seriële console in Linux&lt;/h1&gt;
+&lt;p&gt;Ik moest in Linux via een seriële poort verbinding maken met mijn Dell S4048- en Dell Z9100-ON-switches.&lt;/p&gt;
+&lt;p&gt;Ik sloot mijn RS232-kabel aan op de Dell-switch, maar na het verbinden kreeg ik vreemde tekens.&lt;/p&gt;
+&lt;p&gt;De specificaties op de site van Dell waren:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;115200 baud (zet de Micro-USB-consolepoort op 9600 baud).&lt;/li&gt;
+&lt;li&gt;Geen pariteit.&lt;/li&gt;
+&lt;li&gt;8 databits.&lt;/li&gt;
+&lt;li&gt;1 stopbit.&lt;/li&gt;
+&lt;li&gt;Geen flow control.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Ik probeerde minicom en cu, zonder succes.
+Uiteindelijk werkte het met &lt;a href="http://www.columbia.edu/kermit/ck90.html" class="external-link" target="_blank" rel="noopener"&gt;Kermit&lt;/a&gt;, met dit configuratiebestand &lt;code&gt;~/.kermrc&lt;/code&gt;:&lt;/p&gt;</description></item><item><title>Toetsenbord werkt niet op een Fujitsu Lifebook met Fedora 36</title><link>https://tlnd.org/nl/Linux/fedora/Keyboard_not_working_on_Fujitsu_Lifebook_on_Fedora/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/fedora/Keyboard_not_working_on_Fujitsu_Lifebook_on_Fedora/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/fedora/Keyboard_not_working_on_Fujitsu_Lifebook_on_Fedora/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Na het installeren van Fedora Linux 36 op mijn Fujitsu Lifebook U7410 werkte het toetsenbord niet meer. Ik heb het opgelost door de GRUB-configuratie aan te passen.&lt;/p&gt;
+&lt;p&gt;Zet deze regel onderaan &lt;code&gt;/etc/default/grub&lt;/code&gt;:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-sh" data-lang="sh"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nv"&gt;GRUB_CMDLINE_LINUX&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="s2"&gt;&amp;#34;&lt;/span&gt;&lt;span class="nv"&gt;$GRUB_CMDLINE_LINUX&lt;/span&gt;&lt;span class="s2"&gt; i8042.reset i8042.nomux i8042.nopnp i8042.noloop&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Maak na het aanpassen de GRUB-configuratie opnieuw aan:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-sh" data-lang="sh"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;grub2-mkconfig -o &lt;span class="s2"&gt;&amp;#34;&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;readlink -e /etc/grub2.cfg&lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="s2"&gt;&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Start daarna opnieuw op.&lt;/p&gt;
+&lt;h2 id="makkelijker-op-het-huidige-fedora-grubby"&gt;Makkelijker op het huidige Fedora: grubby&lt;/h2&gt;
+&lt;p&gt;Met Fedora&amp;rsquo;s eigen tool voeg je kernelopties toe aan elke geïnstalleerde kernel, zonder bestanden te bewerken:&lt;/p&gt;</description></item><item><title>YubiKey op Linux — veilig beginnen</title><link>https://tlnd.org/nl/Linux/yubikey/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-yubikey-op-linux--veilig-beginnen"&gt;🔐 YubiKey op Linux — veilig beginnen&lt;/h1&gt;
+&lt;p&gt;Een praktische handleiding voor het gebruik van een YubiKey vanaf de Linux-commandoregel.
+De commando&amp;rsquo;s staan erbij voor &lt;strong&gt;Debian/Ubuntu&lt;/strong&gt; (&lt;code&gt;apt&lt;/code&gt;) en &lt;strong&gt;Fedora&lt;/strong&gt; (&lt;code&gt;dnf&lt;/code&gt;).&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Hardwaretokens kunnen je beveiliging naar een heel hoog niveau tillen — &lt;strong&gt;maar alleen als ze goed zijn ingesteld en goed worden gebruikt.&lt;/strong&gt;
+Een slecht ingesteld token geeft je &lt;em&gt;schijnveiligheid&lt;/em&gt;, geen echte bescherming.&lt;/p&gt;</description></item><item><title>YubiKey 1 — Installatie (Debian/Ubuntu en Fedora)</title><link>https://tlnd.org/nl/Linux/yubikey/01_installation/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/01_installation/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/01_installation/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="1-installatie"&gt;1. Installatie&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/Linux/yubikey/"&gt;← Terug naar het overzicht&lt;/a&gt; · Volgende: &lt;a href="https://tlnd.org/nl/Linux/yubikey/02_first_time_setup/"&gt;2. Eerste instelling →&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Doel:&lt;/strong&gt; de software installeren, de smartcard-daemon starten en je YubiKey zien met &lt;code&gt;ykman info&lt;/code&gt; en &lt;code&gt;gpg --card-status&lt;/code&gt;.&lt;/p&gt;
+&lt;table&gt;
+ &lt;thead&gt;
+ &lt;tr&gt;
+ &lt;th&gt;Pakket&lt;/th&gt;
+ &lt;th&gt;Wat het is&lt;/th&gt;
+ &lt;/tr&gt;
+ &lt;/thead&gt;
+ &lt;tbody&gt;
+ &lt;tr&gt;
+ &lt;td&gt;GnuPG (&lt;code&gt;gnupg2&lt;/code&gt;)&lt;/td&gt;
+ &lt;td&gt;De universele crypto-engine (OpenPGP)&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;scdaemon&lt;/td&gt;
+ &lt;td&gt;Smartcard-daemon voor GnuPG&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;pcsc-lite / pcscd&lt;/td&gt;
+ &lt;td&gt;PC/SC-smartcard-daemon (praat met de YubiKey)&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;yubikey-manager&lt;/td&gt;
+ &lt;td&gt;&lt;code&gt;ykman&lt;/code&gt;, de CLI voor de YubiKey&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;pcsc-tools&lt;/td&gt;
+ &lt;td&gt;&lt;code&gt;pcsc_scan&lt;/code&gt;, handig bij het zoeken naar fouten&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;hr&gt;
+&lt;h2 id="11-debian--ubuntu"&gt;1.1 Debian / Ubuntu&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo apt update
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo apt install gnupg2 scdaemon pcscd pcsc-tools yubikey-manager yubikey-personalization pipx
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now pcscd.socket
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Optioneel (alleen Ubuntu) — nieuwere Yubico-pakketten uit de officiële PPA:&lt;/p&gt;</description></item><item><title>YubiKey 2 — Eerste instelling (het absolute minimum)</title><link>https://tlnd.org/nl/Linux/yubikey/02_first_time_setup/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/02_first_time_setup/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/02_first_time_setup/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="2-eerste-instelling--het-absolute-minimum"&gt;2. Eerste instelling — het absolute minimum&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/Linux/yubikey/01_installation/"&gt;← 1. Installatie&lt;/a&gt; · &lt;a href="https://tlnd.org/nl/Linux/yubikey/"&gt;Overzicht&lt;/a&gt; · Volgende: &lt;a href="https://tlnd.org/nl/Linux/yubikey/03_totp_oath/"&gt;3. TOTP-codes →&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Elke YubiKey verlaat de fabriek met &lt;strong&gt;dezelfde, openbaar bekende standaardwaarden&lt;/strong&gt;. Zolang je die niet verandert, kan iedereen die je sleutel in handen heeft hem gebruiken.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;✅ Loop deze checklist door voor &lt;strong&gt;elke&lt;/strong&gt; YubiKey die je hebt, ook de reservesleutel.&lt;/p&gt;</description></item><item><title>YubiKey 3 — TOTP-codes (OATH)</title><link>https://tlnd.org/nl/Linux/yubikey/03_totp_oath/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/03_totp_oath/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/03_totp_oath/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="3-totp-codes-oath"&gt;3. TOTP-codes (OATH)&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/Linux/yubikey/02_first_time_setup/"&gt;← 2. Eerste instelling&lt;/a&gt; · &lt;a href="https://tlnd.org/nl/Linux/yubikey/"&gt;Overzicht&lt;/a&gt; · Volgende: &lt;a href="https://tlnd.org/nl/Linux/yubikey/04_ssh_fido2/"&gt;4. SSH met FIDO2 →&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Doel:&lt;/strong&gt; je authenticatorcodes (GitHub, Google, …) op de YubiKey bewaren in plaats van (of naast) je telefoon.&lt;/p&gt;
+&lt;h3 id="waarom-een-bestaand-totp-geheim-kopiëren"&gt;Waarom een bestaand TOTP-geheim kopiëren?&lt;/h3&gt;
+&lt;p&gt;Als een website je een QR-code laat zien, toont hij ook een geheim als tekst (Base32, bijvoorbeeld &lt;code&gt;JBSWY3DPEHPK3PXP&lt;/code&gt;). Zet je &lt;strong&gt;datzelfde geheim&lt;/strong&gt; op meerdere YubiKeys (en/of in een authenticator-app), dan geven ze allemaal dezelfde codes — zo heb je een reserve.&lt;/p&gt;</description></item><item><title>YubiKey 4 — SSH met FIDO2</title><link>https://tlnd.org/nl/Linux/yubikey/04_ssh_fido2/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/04_ssh_fido2/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/04_ssh_fido2/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="4-ssh-met-fido2"&gt;4. SSH met FIDO2&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/Linux/yubikey/03_totp_oath/"&gt;← 3. TOTP-codes&lt;/a&gt; · &lt;a href="https://tlnd.org/nl/Linux/yubikey/"&gt;Overzicht&lt;/a&gt; · Volgende: &lt;a href="https://tlnd.org/nl/Linux/yubikey/05_openpgp_gpg_ssh/"&gt;5. OpenPGP →&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Doel:&lt;/strong&gt; een SSH-sleutel waarvan het privédeel de YubiKey nooit verlaat. Dit is de &lt;strong&gt;eenvoudigste&lt;/strong&gt; veilige manier om SSH met een YubiKey te gebruiken. (OpenPGP, hoofdstuk 5, is flexibeler maar ingewikkelder.)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Voordat je begint:&lt;/strong&gt; rond &lt;a href="https://tlnd.org/nl/Linux/yubikey/02_first_time_setup/"&gt;hoofdstuk 2&lt;/a&gt; af — in elk geval de FIDO2-PIN. Je moet het verschil tussen een privésleutel en een publieke sleutel kennen.&lt;/p&gt;</description></item><item><title>YubiKey 6 — Versleutelen met age (PIV)</title><link>https://tlnd.org/nl/Linux/yubikey/06_age_piv/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/06_age_piv/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/06_age_piv/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="6-versleutelen-met-age-piv"&gt;6. Versleutelen met age (PIV)&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/Linux/yubikey/05_openpgp_gpg_ssh/"&gt;← 5. OpenPGP&lt;/a&gt; · &lt;a href="https://tlnd.org/nl/Linux/yubikey/"&gt;Overzicht&lt;/a&gt; · Volgende: &lt;a href="https://tlnd.org/nl/Linux/yubikey/07_linux_login_pam/"&gt;7. Inloggen op Linux →&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Doel:&lt;/strong&gt; bestanden versleutelen met &lt;a href="https://github.com/FiloSottile/age" class="external-link" target="_blank" rel="noopener"&gt;&lt;code&gt;age&lt;/code&gt;&lt;/a&gt;, zodat alleen je YubiKey(s) — of een offline reservesleutel — ze kunnen ontsleutelen. Een eenvoudig alternatief voor OpenPGP.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="61--opmerking-over-post-quantum"&gt;6.1 ⚠️ Opmerking over post-quantum&lt;/h2&gt;
+&lt;p&gt;age met een YubiKey is &lt;strong&gt;niet post-quantumveilig (PQ)&lt;/strong&gt;.&lt;/p&gt;</description></item><item><title>YubiKey 7 — Inloggen op Linux met PAM (sudo, bureaublad, TTY)</title><link>https://tlnd.org/nl/Linux/yubikey/07_linux_login_pam/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/07_linux_login_pam/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/07_linux_login_pam/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="7-inloggen-op-linux-met-pam-sudo-bureaublad-tty"&gt;7. Inloggen op Linux met PAM (sudo, bureaublad, TTY)&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/Linux/yubikey/06_age_piv/"&gt;← 6. Versleutelen met age&lt;/a&gt; · &lt;a href="https://tlnd.org/nl/Linux/yubikey/"&gt;Overzicht&lt;/a&gt; · Volgende: &lt;a href="https://tlnd.org/nl/Linux/yubikey/08_troubleshooting/"&gt;8. Problemen oplossen →&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Doel:&lt;/strong&gt; je YubiKey (aanraken) verplicht maken voor &lt;code&gt;sudo&lt;/code&gt;, &lt;code&gt;su&lt;/code&gt;, het inloggen op het bureaublad (GDM) en op een TTY, met &lt;code&gt;pam_u2f&lt;/code&gt; (FIDO2/U2F).&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;🚨 &lt;strong&gt;Je kunt jezelf buitensluiten.&lt;/strong&gt; Houd een &lt;strong&gt;root-shell open in een tweede terminal&lt;/strong&gt; (&lt;code&gt;sudo -i&lt;/code&gt;) terwijl je PAM-bestanden aanpast, en test voordat je uitlogt. Gaat er iets mis, verwijder dan de regel die je hebt toegevoegd.&lt;/p&gt;</description></item><item><title>YubiKey 8 — Problemen oplossen</title><link>https://tlnd.org/nl/Linux/yubikey/08_troubleshooting/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/08_troubleshooting/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/08_troubleshooting/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt; De commando&amp;rsquo;s zijn niet vertaald.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="8-problemen-oplossen"&gt;8. Problemen oplossen&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://tlnd.org/nl/Linux/yubikey/07_linux_login_pam/"&gt;← 7. Inloggen op Linux&lt;/a&gt; · &lt;a href="https://tlnd.org/nl/Linux/yubikey/"&gt;Overzicht&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="-snelle-controles"&gt;🧪 Snelle controles&lt;/h2&gt;
+&lt;p&gt;Doe deze eerst — ze laten zien waar het probleem zit:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;lsusb &lt;span class="p"&gt;|&lt;/span&gt; grep -i yubi &lt;span class="c1"&gt;# is the key on USB?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;systemctl status pcscd.socket &lt;span class="c1"&gt;# is the smartcard daemon running?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ykman info &lt;span class="c1"&gt;# can ykman talk to it?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;gpg --card-status &lt;span class="c1"&gt;# can GnuPG talk to it?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;gpg -K &lt;span class="c1"&gt;# ssb&amp;gt; = subkey on the YubiKey&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;echo&lt;/span&gt; &lt;span class="nv"&gt;$SSH_AUTH_SOCK&lt;/span&gt; &lt;span class="c1"&gt;# which SSH agent is used?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ssh-add -L &lt;span class="c1"&gt;# which keys does the agent offer?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ssh -vvv host &lt;span class="c1"&gt;# what happens during login?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
+&lt;h2 id="de-yubikey-wordt-niet-gevonden"&gt;De YubiKey wordt niet gevonden&lt;/h2&gt;
+&lt;h3 id="gpg---card-status--no-such-device--card-not-present"&gt;&lt;code&gt;gpg --card-status&lt;/code&gt; → &lt;em&gt;No such device&lt;/em&gt; / &lt;em&gt;Card not present&lt;/em&gt;&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Draait &lt;code&gt;pcscd&lt;/code&gt;?
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now pcscd.socket
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Herstart scdaemon:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;gpgconf --kill scdaemon
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;gpg --card-status
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Laat scdaemon &lt;code&gt;pcscd&lt;/code&gt; gebruiken in plaats van een eigen USB-driver — voeg toe aan &lt;code&gt;~/.gnupg/scdaemon.conf&lt;/code&gt;:
+&lt;pre tabindex="0"&gt;&lt;code class="language-conf" data-lang="conf"&gt;disable-ccid
+&lt;/code&gt;&lt;/pre&gt;en daarna &lt;code&gt;gpgconf --kill scdaemon&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fedora:&lt;/strong&gt; &lt;em&gt;access denied&lt;/em&gt; van polkit → voeg de polkit-regel uit &lt;a href="https://tlnd.org/nl/Linux/yubikey/01_installation/"&gt;1.2 stap 4&lt;/a&gt; toe.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id="ykman-werkt-maar-gpg-niet-of-andersom"&gt;&lt;code&gt;ykman&lt;/code&gt; werkt maar &lt;code&gt;gpg&lt;/code&gt; niet (of andersom)&lt;/h3&gt;
+&lt;p&gt;Er kan maar één programma tegelijk de kaart gebruiken. Stop het andere:&lt;/p&gt;</description></item></channel></rss>

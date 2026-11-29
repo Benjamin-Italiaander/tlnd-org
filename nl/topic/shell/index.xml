@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Shell &amp; commandoregel on Benjamin Italiaander</title><link>https://tlnd.org/nl/topic/shell/</link><description>Recent content in Shell &amp; commandoregel on Benjamin Italiaander</description><generator>Hugo</generator><language>nl</language><lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tlnd.org/nl/topic/shell/index.xml" rel="self" type="application/rss+xml"/><item><title>Lokale AI met Ollama</title><link>https://tlnd.org/nl/Linux/ai/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/ai/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/ai/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-lokale-ai-met-ollama"&gt;🤖 Lokale AI met Ollama&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://ollama.com/" class="external-link" target="_blank" rel="noopener"&gt;Ollama&lt;/a&gt; draait grote taalmodellen (LLM&amp;rsquo;s) op je eigen computer. Niets wat je typt verlaat je computer, het werkt offline, en het kost niets per vraag. Ik gebruik het voor snelle vragen en voor code.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="1-installeren"&gt;1. Installeren&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -fsSL https://ollama.com/install.sh &lt;span class="p"&gt;|&lt;/span&gt; sh
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Dit installeert &lt;code&gt;ollama&lt;/code&gt; en een systemd-service die luistert op &lt;code&gt;http://localhost:11434&lt;/code&gt;. Met een grafische kaart van NVIDIA of AMD gebruikt het automatisch de GPU.&lt;/p&gt;</description></item><item><title>Spiekbriefje Linux-netwerken: ip, nmcli, DNS en WireGuard</title><link>https://tlnd.org/nl/Linux/networking/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/networking/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/networking/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-spiekbriefje-linux-netwerken"&gt;🌐 Spiekbriefje Linux-netwerken&lt;/h1&gt;
+&lt;p&gt;&lt;code&gt;ifconfig&lt;/code&gt;, &lt;code&gt;route&lt;/code&gt; en &lt;code&gt;netstat&lt;/code&gt; zijn verouderd; op huidige Linux-systemen gebruik je &lt;strong&gt;&lt;code&gt;ip&lt;/code&gt;&lt;/strong&gt;, &lt;strong&gt;&lt;code&gt;ss&lt;/code&gt;&lt;/strong&gt; en &lt;strong&gt;&lt;code&gt;nmcli&lt;/code&gt;&lt;/strong&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="adressen-verbindingen-en-routes-ip"&gt;Adressen, verbindingen en routes: ip&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ip -br a &lt;span class="c1"&gt;# all interfaces and addresses, one line each&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ip a show dev eth0 &lt;span class="c1"&gt;# one interface, in detail&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ip -br link &lt;span class="c1"&gt;# link state (UP/DOWN) and MAC addresses&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ip r &lt;span class="c1"&gt;# routing table (IPv4)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ip -6 r &lt;span class="c1"&gt;# routing table (IPv6)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ip route get 1.1.1.1 &lt;span class="c1"&gt;# which interface and gateway are used for this address?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ip neigh &lt;span class="c1"&gt;# ARP / neighbour table: who is on the local network&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ip -s link show dev eth0 &lt;span class="c1"&gt;# packet counters and errors&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Tijdelijke wijzigingen (weg na een herstart):&lt;/p&gt;</description></item><item><title>systemd: de basis (services, logs en timers)</title><link>https://tlnd.org/nl/Linux/systemd/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/systemd/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/systemd/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-systemd-de-basis"&gt;⚙️ systemd: de basis&lt;/h1&gt;
+&lt;p&gt;systemd start en bewaakt alles op een modern Linux-systeem: services, timers, koppelingen van schijven, en de logs. Twee commando&amp;rsquo;s doen bijna alles: &lt;strong&gt;&lt;code&gt;systemctl&lt;/code&gt;&lt;/strong&gt; en &lt;strong&gt;&lt;code&gt;journalctl&lt;/code&gt;&lt;/strong&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="services-met-systemctl"&gt;Services met systemctl&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;systemctl status nginx &lt;span class="c1"&gt;# is it running? last log lines&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl start nginx &lt;span class="c1"&gt;# start now&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl stop nginx &lt;span class="c1"&gt;# stop now&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl restart nginx &lt;span class="c1"&gt;# stop + start&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl reload nginx &lt;span class="c1"&gt;# re-read the config without stopping (if supported)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now nginx &lt;span class="c1"&gt;# start now AND at every boot&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl disable --now nginx &lt;span class="c1"&gt;# stop now and don&amp;#39;t start at boot&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;systemctl is-enabled nginx &lt;span class="c1"&gt;# enabled / disabled&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;systemctl --failed &lt;span class="c1"&gt;# everything that went wrong&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;systemctl list-units --type&lt;span class="o"&gt;=&lt;/span&gt;service &lt;span class="c1"&gt;# all loaded services&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Verander een instelling van een service zonder het originele bestand te bewerken (dat wordt bij updates overschreven):&lt;/p&gt;</description></item><item><title>Schrijfsnelheid benchmarken</title><link>https://tlnd.org/nl/Linux/benchmark/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/benchmark/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/benchmark/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-de-schrijfsnelheid-van-een-schijf-benchmarken"&gt;💾 De schrijfsnelheid van een schijf benchmarken&lt;/h1&gt;
+&lt;p&gt;Soms wil je testen hoe snel een (netwerk)schijf schrijfacties aankan.&lt;/p&gt;
+&lt;p&gt;Een gebruikelijke methode:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Schrijf &lt;strong&gt;één groot bestand&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Splits het in &lt;strong&gt;veel kleine bestanden&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Meet hoe snel je ze kopieert met &lt;code&gt;rsync&lt;/code&gt; of &lt;code&gt;cp&lt;/code&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Waarom?
+Sommige opslagsystemen kunnen grote opeenvolgende schrijfacties prima aan, maar hebben moeite met veel kleine bestanden (metadata-overhead, IOPS-limieten, enzovoort).&lt;/p&gt;</description></item><item><title>Bestanden zoeken zonder verborgen bestanden</title><link>https://tlnd.org/nl/Linux/find_exclude_hidden_files/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/find_exclude_hidden_files/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/find_exclude_hidden_files/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="bestanden-zoeken-en-verborgen--bestanden-overslaan"&gt;Bestanden zoeken en verborgen (&lt;code&gt;.*&lt;/code&gt;) bestanden overslaan&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;find /home/user ! -path &lt;span class="s1"&gt;&amp;#39;*/.*&amp;#39;&lt;/span&gt; -type f
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ul&gt;
+&lt;li&gt;Vervang &lt;code&gt;/home/user&lt;/code&gt; door de map waarin je wilt zoeken.&lt;/li&gt;
+&lt;li&gt;Verander &lt;code&gt;-type f&lt;/code&gt; (bestanden) in &lt;code&gt;-type d&lt;/code&gt; om mappen te zoeken.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Dag screen, hallo Zellij</title><link>https://tlnd.org/nl/Linux/cli/bye-bye-screen-hello-zellij/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/bye-bye-screen-hello-zellij/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/bye-bye-screen-hello-zellij/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;⚠️ &lt;strong&gt;Deze notitie is oud.&lt;/strong&gt; Op mijn desktop gebruik ik Zellij niet meer: ik gebruik nu de
+&lt;a href="https://tlnd.org/nl/Linux/cli/kitty_terminal/"&gt;kitty-terminal&lt;/a&gt;, waarvan de tabbladen, splitsingen en lay-outs alles
+doen waar ik Zellij voor gebruikte. Op een server is Zellij (of tmux) nog steeds een goede
+keuze, als je sessies wilt die blijven draaien als je de terminal sluit of je SSH-verbinding
+wegvalt.&lt;/p&gt;</description></item><item><title>Diff: twee bestanden vergelijken</title><link>https://tlnd.org/nl/Linux/cli/diff/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/diff/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/diff/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="de-verschillen-tussen-twee-bestanden-tonen"&gt;De verschillen tussen twee bestanden tonen&lt;/h1&gt;
+&lt;p&gt;Naast elkaar, in twee kolommen:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;diff --side-by-side file_one.txt file_two.txt
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Naast elkaar, met alleen de regels die verschillen:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;diff --side-by-side --suppress-common-lines file_one.txt file_two.txt
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;code&gt;-y&lt;/code&gt; is de korte vorm van &lt;code&gt;--side-by-side&lt;/code&gt;.&lt;/p&gt;</description></item><item><title>Een gebruiker toegang geven tot seriële (TTY-)apparaten</title><link>https://tlnd.org/nl/Linux/bash_tricks/allow_tty/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/bash_tricks/allow_tty/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/bash_tricks/allow_tty/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="een-gebruiker-toegang-geven-tot-seriële-tty-apparaten"&gt;Een gebruiker toegang geven tot seriële (TTY-)apparaten&lt;/h1&gt;
+&lt;p&gt;Maak op Ubuntu de gebruiker aan en voeg die toe aan de groep &lt;code&gt;dialout&lt;/code&gt;. &lt;code&gt;dialout&lt;/code&gt; geeft normaal toegang tot seriële apparaten zoals &lt;code&gt;/dev/ttyUSB0&lt;/code&gt;, &lt;code&gt;/dev/ttyACM0&lt;/code&gt; en &lt;code&gt;/dev/ttyS0&lt;/code&gt;.&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# Create the user&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo adduser username
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# Allow access to serial/TTY devices&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo usermod -aG dialout username
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Controleer:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;groups username
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Je ziet dan zoiets als:&lt;/p&gt;</description></item><item><title>Een kolom uit een bestand halen</title><link>https://tlnd.org/nl/Linux/cli/Filter_from_tab/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/Filter_from_tab/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/Filter_from_tab/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="een-bepaalde-kolom-ophalen-in-de-linux-cli"&gt;Een bepaalde kolom ophalen in de Linux-CLI&lt;/h1&gt;
+&lt;p&gt;Soms wil je op de Linux-commandoregel een bepaalde kolom (of een veld gescheiden door tabs) uit een bestand halen.&lt;/p&gt;
+&lt;h3 id="voorbeeldbestand"&gt;Voorbeeldbestand&lt;/h3&gt;
+&lt;p&gt;Stel dat we een bestand (&lt;code&gt;file.txt&lt;/code&gt;) hebben met deze inhoud:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;A B C 
+D E F 
+G H I 
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id="de-eerste-kolom-ophalen"&gt;De eerste kolom ophalen&lt;/h3&gt;
+&lt;p&gt;Om de eerste kolom van elke regel te krijgen, gebruik je &lt;code&gt;awk&lt;/code&gt;:&lt;/p&gt;</description></item><item><title>Een QR-code maken vanuit een pipe in de Linux-CLI</title><link>https://tlnd.org/nl/Linux/cli/qrcode/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/qrcode/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/qrcode/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="een-qr-code-maken-van-de-uitvoer-van-een-commando"&gt;Een QR-code maken van de uitvoer van een commando&lt;/h1&gt;
+&lt;p&gt;Ik wilde de uitvoer van een commando omzetten in een QR-code. Zo maak je een QR-code vanuit een pipe in de Linux-CLI:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;qrencode -t ansiutf8 &amp;lt; ./somefile.txt
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Ik beheer mijn wachtwoorden met &lt;code&gt;pass&lt;/code&gt; en wilde een wachtwoord met een QR-code naar mijn telefoon overzetten:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pass work/someaccount &lt;span class="p"&gt;|&lt;/span&gt; head -n1 &lt;span class="p"&gt;|&lt;/span&gt; tr -d &lt;span class="s1"&gt;&amp;#39;\n&amp;#39;&lt;/span&gt; &lt;span class="p"&gt;|&lt;/span&gt; qrencode -t ansiutf8
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;code&gt;tr&lt;/code&gt; haalt het regeleinde aan het eind weg.&lt;/p&gt;</description></item><item><title>Elk woord op een eigen regel</title><link>https://tlnd.org/nl/Linux/cli/remove-blank-spaces/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/remove-blank-spaces/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/remove-blank-spaces/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="elk-woord-op-een-eigen-regel-zetten"&gt;Elk woord op een eigen regel zetten&lt;/h1&gt;
+&lt;p&gt;Heb je een bestand met tekst zoals dit:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-text" data-lang="text"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;abcd efdg ijklm sfgsdf
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sdgf gfgf gdfg dgdffdg
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;en wil je elk woord op een aparte regel, dan is &lt;code&gt;xargs&lt;/code&gt; het makkelijkst:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;xargs -n &lt;span class="m"&gt;1&lt;/span&gt; &amp;lt; ./somefile.txt
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>Het date-commando in bash</title><link>https://tlnd.org/nl/Linux/bash_tricks/date_command/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/bash_tricks/date_command/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/bash_tricks/date_command/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="een-paar-kleine-voorbeelden-van-het-date-commando"&gt;Een paar kleine voorbeelden van het date-commando&lt;/h1&gt;
+&lt;p&gt;Toon de dag van de week als getal (1 = maandag), altijd handig om te weten:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;date +%u
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Toon het kwartaal van het jaar:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;date +%q
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;In een script:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="cp"&gt;#!/bin/bash
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nv"&gt;todayWeekday&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;date +%u&lt;span class="k"&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nv"&gt;todayQuarter&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;date +%q&lt;span class="k"&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;echo&lt;/span&gt; &lt;span class="s2"&gt;&amp;#34;Today is weekday &lt;/span&gt;&lt;span class="nv"&gt;$todayWeekday&lt;/span&gt;&lt;span class="s2"&gt;, in quarter &lt;/span&gt;&lt;span class="nv"&gt;$todayQuarter&lt;/span&gt;&lt;span class="s2"&gt; of the year.&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>ImageMagick</title><link>https://tlnd.org/nl/Linux/cli/ImageMagick/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/ImageMagick/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/ImageMagick/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="imagemagick-gebruiken"&gt;ImageMagick gebruiken&lt;/h1&gt;
+&lt;p&gt;Moet je snel een afbeelding of document omzetten? ImageMagick is een commandoregeltool die je daarbij heel veel tijd kan besparen. Hier een korte handleiding om het te installeren en te gebruiken om afbeeldingen, pdf&amp;rsquo;s en meer om te zetten. Ideaal om herhalend werk te automatiseren.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;💡 In ImageMagick 7 heet het commando &lt;code&gt;convert&lt;/code&gt; voortaan &lt;code&gt;magick&lt;/code&gt; (bijvoorbeeld &lt;code&gt;magick input.psd output.jpg&lt;/code&gt;). &lt;code&gt;convert&lt;/code&gt; werkt nog wel, maar is verouderd.&lt;/p&gt;</description></item><item><title>Ingelogde gebruikers tellen</title><link>https://tlnd.org/nl/Linux/bash_tricks/display_number_of_loggedin_users/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/bash_tricks/display_number_of_loggedin_users/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/bash_tricks/display_number_of_loggedin_users/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="het-aantal-ingelogde-gebruikers-tonen-met-het-who-commando"&gt;Het aantal ingelogde gebruikers tonen met het who-commando&lt;/h1&gt;
+&lt;p&gt;Bijhouden hoeveel gebruikers op een systeem zijn ingelogd kan heel handig zijn. Dit korte Bash-commando toont het precieze aantal actieve gebruikers:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;who -q &lt;span class="p"&gt;|&lt;/span&gt; grep &lt;span class="s2"&gt;&amp;#34;users=&amp;#34;&lt;/span&gt; &lt;span class="p"&gt;|&lt;/span&gt; sed &lt;span class="s1"&gt;&amp;#39;s/# users=//g&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Wil je het aantal doorlopend en live zien, voer het dan uit met &lt;code&gt;watch&lt;/code&gt;:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;watch &lt;span class="s2"&gt;&amp;#34;who -q | grep &amp;#39;users=&amp;#39; | sed &amp;#39;s/# users=//g&amp;#39;&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>Kopiëren en plakken in de CLI</title><link>https://tlnd.org/nl/Linux/cli/copy-and-paste-in-cli/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/copy-and-paste-in-cli/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/copy-and-paste-in-cli/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="kopiëren-en-plakken-in-de-linux-terminal-is-makkelijk-met-xclip"&gt;Kopiëren en plakken in de Linux-terminal is makkelijk met xclip&lt;/h1&gt;
+&lt;h3 id="een-eenvoudig-commando"&gt;Een eenvoudig commando&lt;/h3&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# Copy whatever is piped in to the clipboard&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;xclip -selection c
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="er-een-functie-van-maken"&gt;Er een functie van maken&lt;/h3&gt;
+&lt;p&gt;Ik vergeet het commando steeds, dus heb ik een functie aan mijn &lt;code&gt;.bashrc&lt;/code&gt; toegevoegd:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# Use it by piping something into copy-to-clipboard&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;copy-to-clipboard&lt;span class="o"&gt;()&lt;/span&gt; &lt;span class="o"&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; xclip -selection c
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="o"&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# For example:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;cat some-file.txt &lt;span class="p"&gt;|&lt;/span&gt; copy-to-clipboard
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="onder-wayland"&gt;Onder Wayland&lt;/h3&gt;
+&lt;p&gt;&lt;code&gt;xclip&lt;/code&gt; werkt alleen met X11. De meeste desktops (GNOME op Fedora en Ubuntu) gebruiken nu &lt;strong&gt;Wayland&lt;/strong&gt;, en daar heb je &lt;code&gt;wl-copy&lt;/code&gt; uit het pakket &lt;code&gt;wl-clipboard&lt;/code&gt; nodig:&lt;/p&gt;</description></item><item><title>Linux CLI-spiekbriefje (dagelijks gebruik)</title><link>https://tlnd.org/nl/Linux/cheatsheet_bash/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cheatsheet_bash/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cheatsheet_bash/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-linux-cli-spiekbriefje-dagelijks-gebruik"&gt;🧠 Linux CLI-spiekbriefje (dagelijks gebruik)&lt;/h1&gt;
+&lt;h2 id="-zoeken-in-de-geschiedenis"&gt;🔎 Zoeken in de geschiedenis&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + r &lt;span class="c1"&gt;# Terugzoeken (typ om te zoeken, druk nogmaals voor oudere treffers)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + s &lt;span class="c1"&gt;# Vooruit zoeken (staat vaak standaard uit)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;history&lt;/span&gt; &lt;span class="c1"&gt;# De commandogeschiedenis tonen&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;history&lt;/span&gt; &lt;span class="p"&gt;|&lt;/span&gt; grep ssh &lt;span class="c1"&gt;# Zoeken in de geschiedenis met grep&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;!123 &lt;span class="c1"&gt;# Commando nummer 123 uit de geschiedenis uitvoeren&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;!! &lt;span class="c1"&gt;# Het vorige commando uitvoeren&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;!ssh &lt;span class="c1"&gt;# Het laatste commando dat met &amp;#34;ssh&amp;#34; begint uitvoeren&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
+&lt;h2 id="-de-cursor-verplaatsen-superhandig"&gt;✏️ De cursor verplaatsen (SUPERhandig)&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + a &lt;span class="c1"&gt;# Naar het begin van de regel&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + e &lt;span class="c1"&gt;# Naar het eind van de regel&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Alt + b &lt;span class="c1"&gt;# Eén woord terug&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Alt + f &lt;span class="c1"&gt;# Eén woord vooruit&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + x Ctrl + x &lt;span class="c1"&gt;# Wisselen tussen begin van de regel en de cursor&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Alt + . &lt;span class="c1"&gt;# Laatste argument van het vorige commando invoegen (nog eens drukken voor oudere)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
+&lt;h2 id="-bewerken-en-verwijderen"&gt;✂️ Bewerken en verwijderen&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + u &lt;span class="c1"&gt;# Verwijderen van cursor → begin&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + k &lt;span class="c1"&gt;# Verwijderen van cursor → eind&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + w &lt;span class="c1"&gt;# Vorige woord verwijderen&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + d &lt;span class="c1"&gt;# Teken onder de cursor verwijderen&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + h &lt;span class="c1"&gt;# Teken vóór de cursor verwijderen (backspace)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + _ &lt;span class="c1"&gt;# Laatste bewerking ongedaan maken&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + y &lt;span class="c1"&gt;# Laatst verwijderde tekst plakken (yank)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
+&lt;h2 id="-scherm-leegmaken--resetten"&gt;🧹 Scherm leegmaken / resetten&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + l &lt;span class="c1"&gt;# Scherm leegmaken (hetzelfde als &amp;#39;clear&amp;#39;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;clear &lt;span class="c1"&gt;# Scherm leegmaken&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;reset &lt;span class="c1"&gt;# Terminal volledig resetten (voor een kapotte terminal)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
+&lt;h2 id="-processen-beheren"&gt;⏸️ Processen beheren&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + c &lt;span class="c1"&gt;# Huidige commando stoppen&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + z &lt;span class="c1"&gt;# Commando pauzeren; verder met fg of bg&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;fg&lt;/span&gt; &lt;span class="c1"&gt;# Terughalen naar de voorgrond&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;bg&lt;/span&gt; &lt;span class="c1"&gt;# Op de achtergrond verder laten lopen&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;jobs&lt;/span&gt; &lt;span class="c1"&gt;# Achtergrondjobs tonen&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
+&lt;h2 id="-navigeren-en-basis"&gt;📁 Navigeren en basis&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;cd&lt;/span&gt; - &lt;span class="c1"&gt;# Naar de vorige map&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;pwd&lt;/span&gt; &lt;span class="c1"&gt;# Huidige map tonen&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ls -lah &lt;span class="c1"&gt;# Bestanden tonen (uitgebreid + leesbare groottes)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;tree &lt;span class="c1"&gt;# Mappenstructuur tonen (als het geïnstalleerd is)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
+&lt;h2 id="-handige-sneltoetsen"&gt;⚡ Handige sneltoetsen&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Tab &lt;span class="c1"&gt;# Bestanden/commando&amp;#39;s automatisch aanvullen&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Tab Tab &lt;span class="c1"&gt;# Alle mogelijkheden tonen&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + p &lt;span class="c1"&gt;# Vorig commando (zoals ↑)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + n &lt;span class="c1"&gt;# Volgend commando (zoals ↓)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
+&lt;h2 id="-pro-tips"&gt;🧠 Pro-tips&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo !! &lt;span class="c1"&gt;# Het vorige commando opnieuw uitvoeren met sudo&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;!$ &lt;span class="c1"&gt;# Laatste argument van het vorige commando&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# voorbeeld:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;mkdir &lt;span class="nb"&gt;test&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;cd&lt;/span&gt; !$ &lt;span class="c1"&gt;# gaat naar test&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;^oud^nieuw &lt;span class="c1"&gt;# Tekst in het vorige commando vervangen&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# voorbeeld:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ls /var/logg
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;^logg^log &lt;span class="c1"&gt;# verbetert de typfout&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
+&lt;h2 id="-geschiedenis-wissen-pas-op-"&gt;🧼 Geschiedenis wissen (pas op 😄)&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;history&lt;/span&gt; -c &lt;span class="c1"&gt;# Geschiedenis van de huidige sessie wissen&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;history&lt;/span&gt; -w &lt;span class="c1"&gt;# Wijzigingen naar ~/.bash_history schrijven&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
+&lt;h2 id="-bonus-zsh--oh-my-zsh"&gt;🔧 Bonus (zsh / oh-my-zsh)&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Ctrl + r &lt;span class="c1"&gt;# Zoeken in de geschiedenis&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# Installeer fzf voor nog beter zoeken:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# Ctrl + r wordt dan een interactieve fuzzy search&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>Markdown lezen in de CLI</title><link>https://tlnd.org/nl/Linux/cli/read_markdown_in_cli/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/read_markdown_in_cli/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/read_markdown_in_cli/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="markdown-bestanden-lezen-op-de-linux-commandoregel"&gt;Markdown-bestanden lezen op de Linux-commandoregel&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/charmbracelet/glow" class="external-link" target="_blank" rel="noopener"&gt;Glow&lt;/a&gt;: een handige tool die ik tegenkwam. Goed onderhouden en makkelijk in gebruik.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/Textualize/frogmouth" class="external-link" target="_blank" rel="noopener"&gt;Frogmouth&lt;/a&gt;: een eenvoudige Markdown-viewer voor de CLI, gebouwd met &lt;a href="https://github.com/Textualize/textual" class="external-link" target="_blank" rel="noopener"&gt;Textual&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ttscoff/mdless" class="external-link" target="_blank" rel="noopener"&gt;mdless&lt;/a&gt;: lijkt niet regelmatig onderhouden te worden, maar geeft Markdown-bestanden goed weer in de CLI.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/markdownlint/markdownlint" class="external-link" target="_blank" rel="noopener"&gt;Markdown lint tool&lt;/a&gt;: voor de Markdown-puristen, een tool om je Markdown-bestanden te controleren. Niet goed onderhouden.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>OTP-generator in Bash</title><link>https://tlnd.org/nl/Linux/bash_otp_generator/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/bash_otp_generator/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/bash_otp_generator/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="een-otpmfa-tool-maken-in-de-bash-terminal"&gt;Een OTP/MFA-tool maken in de Bash-terminal&lt;/h1&gt;
+&lt;p&gt;Ik was &lt;strong&gt;Google Authenticator&lt;/strong&gt; zat, dus zocht ik een eenvoudige manier om zelf &lt;strong&gt;OTP-codes (eenmalige wachtwoorden)&lt;/strong&gt; te maken, direct in &lt;strong&gt;Bash&lt;/strong&gt;.
+Vervang de voorbeeldtekst hieronder (&lt;code&gt;JHJH...&lt;/code&gt;) door je eigen geheime sleutel.&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;/usr/bin/oathtool -b --totp &lt;span class="s1"&gt;&amp;#39;JHJHJHJHJHJHJHJHJHJHJHJHJ&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Wil je de code meteen naar je klembord kopiëren, gebruik dan &lt;strong&gt;xclip&lt;/strong&gt;:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;/usr/bin/oathtool -b --totp &lt;span class="s1"&gt;&amp;#39;JHJHJHJHJHJHJHJHJHJHJHJHJ&amp;#39;&lt;/span&gt; &lt;span class="p"&gt;|&lt;/span&gt; xclip -selection c
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Zo heb je eenvoudig je eigen OTP-generator in de terminal.&lt;/p&gt;</description></item><item><title>Rechten</title><link>https://tlnd.org/nl/Linux/permissions/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/permissions/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/permissions/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="rechten-en-eigenaar-van-het-ene-bestand-naar-het-andere-kopiëren"&gt;Rechten en eigenaar van het ene bestand naar het andere kopiëren&lt;/h1&gt;
+&lt;h2 id="chmod"&gt;chmod&lt;/h2&gt;
+&lt;p&gt;Om de rechten van het ene bestand naar het andere te kopiëren, gebruik je &lt;code&gt;chmod&lt;/code&gt; met de optie &lt;code&gt;--reference&lt;/code&gt;. In plaats van een modus op te geven (zoals octale rechten als &lt;code&gt;644&lt;/code&gt;), wijs je een referentiebestand aan waarvan de rechten worden overgenomen:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;chmod --reference&lt;span class="o"&gt;=&lt;/span&gt;reference_file target_file
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id="chown"&gt;chown&lt;/h2&gt;
+&lt;p&gt;&lt;code&gt;chown&lt;/code&gt; werkt op dezelfde manier voor eigenaar en groep:&lt;/p&gt;</description></item><item><title>Uitgaande verbindingen tonen</title><link>https://tlnd.org/nl/Linux/cli/outgoing_connections/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/cli/outgoing_connections/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/outgoing_connections/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="uitgaande-verbindingen-tonen-in-de-linux-cli"&gt;Uitgaande verbindingen tonen in de Linux-CLI&lt;/h1&gt;
+&lt;p&gt;Een klein voorbeeld om de externe adressen van je verbindingen te tonen.&lt;/p&gt;
+&lt;p&gt;Uitgaande TCP-verbindingen:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;netstat -atn &lt;span class="p"&gt;|&lt;/span&gt; tr -s &lt;span class="s1"&gt;&amp;#39; &amp;#39;&lt;/span&gt; &lt;span class="p"&gt;|&lt;/span&gt; cut -f5 -d &lt;span class="s1"&gt;&amp;#39; &amp;#39;&lt;/span&gt; &lt;span class="p"&gt;|&lt;/span&gt; grep -v &lt;span class="s1"&gt;&amp;#39;127.0.0.1&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Uitgaande UDP-verbindingen:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;netstat -aun &lt;span class="p"&gt;|&lt;/span&gt; tr -s &lt;span class="s1"&gt;&amp;#39; &amp;#39;&lt;/span&gt; &lt;span class="p"&gt;|&lt;/span&gt; cut -f5 -d &lt;span class="s1"&gt;&amp;#39; &amp;#39;&lt;/span&gt; &lt;span class="p"&gt;|&lt;/span&gt; grep -v &lt;span class="s1"&gt;&amp;#39;127.0.0.1&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Op nieuwere systemen is &lt;code&gt;netstat&lt;/code&gt; misschien niet geïnstalleerd; &lt;code&gt;ss -tn&lt;/code&gt; (TCP) en &lt;code&gt;ss -un&lt;/code&gt; (UDP) geven vergelijkbare uitvoer.&lt;/p&gt;</description></item><item><title>Kitty-terminal: mijn werkende configuratie</title><link>https://tlnd.org/nl/Linux/cli/kitty_terminal/</link><pubDate>Mon, 27 Feb 2023 14:12:45 +0100</pubDate><guid>https://tlnd.org/nl/Linux/cli/kitty_terminal/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/cli/kitty_terminal/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;📦 &lt;em&gt;Het origineel staat in mijn GitHub-repository &lt;a href="https://github.com/Benjamin-Italiaander/kitty_terminal_working_config_example" class="external-link" target="_blank" rel="noopener"&gt;kitty_terminal_working_config_example&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="-kitty-terminal-mijn-werkende-configuratie"&gt;🐱 Kitty-terminal: mijn werkende configuratie&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://sw.kovidgoyal.net/kitty/" class="external-link" target="_blank" rel="noopener"&gt;kitty&lt;/a&gt; is een snelle terminal voor Linux en macOS die de grafische kaart gebruikt. Ik ben overgestapt van GNOME Terminal + &lt;a href="https://zellij.dev/" class="external-link" target="_blank" rel="noopener"&gt;Zellij&lt;/a&gt;, omdat kitty alles kan waarvoor ik een multiplexer gebruikte (tabbladen, splitsingen, lay-outs) en nog veel meer: het toont afbeeldingen, maakt bestandsnamen klikbaar en heeft kleine ingebouwde hulpprogramma&amp;rsquo;s, de &lt;strong&gt;kittens&lt;/strong&gt;.&lt;/p&gt;</description></item></channel></rss>

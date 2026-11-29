@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Tape on Benjamin Italiaander</title><link>https://tlnd.org/Linux/backup/tape/</link><description>Recent content in Tape on Benjamin Italiaander</description><generator>Hugo</generator><language>en</language><lastBuildDate>Wed, 11 May 2016 00:00:00 +0000</lastBuildDate><atom:link href="https://tlnd.org/Linux/backup/tape/index.xml" rel="self" type="application/rss+xml"/><item><title>First Tape Commands in Linux</title><link>https://tlnd.org/Linux/backup/tape/first-tape-commands-in-linux/</link><pubDate>Wed, 11 May 2016 00:00:00 +0000</pubDate><guid>https://tlnd.org/Linux/backup/tape/first-tape-commands-in-linux/</guid><description>&lt;h1 id="manage-tape-autoloaders-drives-and-libraries-from-the-unixlinux-cli"&gt;Manage tape autoloaders, drives and libraries from the Unix/Linux CLI&lt;/h1&gt;
+&lt;p&gt;The first step in managing tapes in Linux is using the &lt;code&gt;mt&lt;/code&gt; and &lt;code&gt;mtx&lt;/code&gt; commands.&lt;/p&gt;
+&lt;p&gt;Tools used in this article:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;lsscsi (list SCSI devices (or hosts), list NVMe devices)&lt;/li&gt;
+&lt;li&gt;mt (control magnetic tape drive operation, from the mt-st package): controls the tape drive, such as tape movement, ejection and drive settings.&lt;/li&gt;
+&lt;li&gt;mtx (control SCSI media changer devices): controls tape libraries (moving cartridges from slots to drives, etc.)&lt;/li&gt;
+&lt;li&gt;tar (an archiving utility)&lt;/li&gt;
+&lt;li&gt;ltfs (Linear Tape File System)&lt;/li&gt;
+&lt;li&gt;sg3-utils (The sg3_utils package contains utilities that send SCSI commands to devices)&lt;/li&gt;
+&lt;li&gt;dd (convert and copy a file)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id="warning-the-first-time-you-load-an-lto-9-tape-it-starts-a-calibration-that-can-take-up-to-2-hours"&gt;Warning! The first time you load an LTO-9 tape, it starts a calibration that can take up to 2 hours&lt;/h2&gt;
+&lt;p&gt;When LTO-9 media is first loaded into an LTO-9 drive, the drive automatically initiates tape calibration, which includes initialization and characterization of the cartridge.&lt;/p&gt;</description></item><item><title>Bareos: Getting Started</title><link>https://tlnd.org/Linux/backup/tape/bearos-start-point/</link><pubDate>Thu, 28 Jan 2016 00:00:00 +0000</pubDate><guid>https://tlnd.org/Linux/backup/tape/bearos-start-point/</guid><description>&lt;h1 id="the-basics-of-bareos"&gt;The basics of Bareos&lt;/h1&gt;
+&lt;h2 id="main-components-of-bareos"&gt;Main components of Bareos&lt;/h2&gt;
+&lt;p&gt;Bareos is made up of the following major components or services:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#bareos-director-service"&gt;Bareos Director Service&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#console-service"&gt;Console Service&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#bareos-file-daemon"&gt;Bareos File Daemon&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#bareos-storage-daemon"&gt;Bareos Storage Daemon&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#bareos-monitor-service"&gt;Bareos Monitor Service&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="bareos-director-service"&gt;Bareos Director Service&lt;/h3&gt;
+&lt;p&gt;The Director is the central control program for all the other daemons. It schedules and supervises all the backup, restore, verify and archive operations. The system administrator uses the Bareos Director to schedule backups and to recover files. The Director runs as a daemon (or service) in the background.&lt;/p&gt;</description></item></channel></rss>

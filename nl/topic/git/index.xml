@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Git on Benjamin Italiaander</title><link>https://tlnd.org/nl/topic/git/</link><description>Recent content in Git on Benjamin Italiaander</description><generator>Hugo</generator><language>nl</language><lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tlnd.org/nl/topic/git/index.xml" rel="self" type="application/rss+xml"/><item><title>YubiKey 9 — Schijfversleuteling (LUKS) en Git-ondertekening</title><link>https://tlnd.org/nl/Linux/yubikey/09_luks_and_git_signing/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/yubikey/09_luks_and_git_signing/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/yubikey/09_luks_and_git_signing/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="9-schijfversleuteling-luks-en-git-ondertekening"&gt;9. Schijfversleuteling (LUKS) en Git-ondertekening&lt;/h1&gt;
+&lt;p&gt;Nog twee dingen die je YubiKey kan met &lt;strong&gt;FIDO2&lt;/strong&gt;, dezelfde functie die je in &lt;a href="https://tlnd.org/nl/Linux/yubikey/04_ssh_fido2/"&gt;hoofdstuk 4 voor SSH&lt;/a&gt; gebruikte:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Je versleutelde schijf ontgrendelen&lt;/strong&gt; bij het opstarten: sleutel erin, FIDO2-PIN typen, aanraken. Geen lange wachtwoordzin meer.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Je Git-commits ondertekenen&lt;/strong&gt;, zodat iedereen (en GitHub) kan zien dat een commit echt van jou komt.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Voordat je begint: je hebt een FIDO2-PIN nodig (&lt;a href="https://tlnd.org/nl/Linux/yubikey/02_first_time_setup/"&gt;hoofdstuk 2&lt;/a&gt;), en liefst een &lt;strong&gt;tweede YubiKey&lt;/strong&gt; als reserve.&lt;/p&gt;</description></item><item><title>Git-notities</title><link>https://tlnd.org/nl/Linux/git/</link><pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate><guid>https://tlnd.org/nl/Linux/git/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;🤖 &lt;em&gt;Deze pagina is met AI vertaald uit het Engels. &lt;a href="https://tlnd.org/Linux/git/"&gt;Lees het origineel in het Engels&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="git"&gt;Git&lt;/h1&gt;
+&lt;h2 id="git-instellen"&gt;Git instellen&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;git config --global user.email &lt;span class="s2"&gt;&amp;#34;you@example.com&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;git config --global user.name &lt;span class="s2"&gt;&amp;#34;Your Name&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id="een-ssh-sleutel-gebruiken-voor-een-bepaalde-remote"&gt;Een SSH-sleutel gebruiken voor een bepaalde remote&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;git remote set-url origin git@github.com:USERNAME/REPOSITORY.git
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id="de-ingestelde-remotes-tonen"&gt;De ingestelde remotes tonen&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;git remote -v
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item></channel></rss>
